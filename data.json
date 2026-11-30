@@ -54,7 +54,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "BARANG SUDAH DATANG"
+          "no_do": "tunggu supir crown"
         },
         {
           "nama": "DH 10",
@@ -155,7 +155,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202611/16925"
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -196,7 +196,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202611/16922"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "DH 10",
@@ -208,7 +208,18 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202611/17012"
+          "no_do": "TUNGGU DO"
+        },
+        {
+          "nama": "ET SP01",
+          "qty": 1,
+          "no_pesanan": "261130N2ERAH00",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
@@ -225,7 +236,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202611/16922"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "HR 9",
@@ -237,7 +248,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202611/17012"
+          "no_do": "TUNGGU DO"
         }
       ]
     }
