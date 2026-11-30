@@ -175,6 +175,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE ADT 30/11/2026",
+      "items": [
+        {
+          "nama": "BTY 7120",
+          "qty": 1,
+          "no_pesanan": "261129K4WK6JK6",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
