@@ -273,6 +273,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 1/12/2026",
+      "items": [
+        {
+          "nama": "KS 778 & ICE 300SC",
+          "qty": 1,
+          "no_pesanan": "261130N6ET7F8G",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
