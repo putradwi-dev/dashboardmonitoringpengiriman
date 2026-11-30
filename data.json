@@ -54,7 +54,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu supir crown"
+          "no_do": "BARANG SUDAH DATANG"
         },
         {
           "nama": "DH 10",
@@ -155,7 +155,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202611/16925"
         }
       ]
     },
@@ -196,7 +196,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202611/16922"
         },
         {
           "nama": "DH 10",
@@ -208,7 +208,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202611/17012"
         }
       ]
     },
@@ -225,7 +225,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202611/16922"
         },
         {
           "nama": "HR 9",
@@ -237,7 +237,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202611/17012"
         }
       ]
     }
