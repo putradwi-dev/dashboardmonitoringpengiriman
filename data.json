@@ -20,25 +20,13 @@
       "grup": "SHOPE MT 28/11/2026",
       "items": [
         {
-          "nama": "C32",
-          "qty": 1,
-          "no_pesanan": "261128ED8C78F8",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Pinjam jika ada"
-        },
-        {
           "nama": "HIS 300PC",
           "qty": 1,
           "no_pesanan": "261127E0YFW4BJ",
           "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
-          "batal": false,
+          "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Pinjam jika ada"
@@ -50,7 +38,7 @@
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
-          "batal": false,
+          "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Pinjam jika ada"
@@ -142,6 +130,22 @@
           "qty": 1,
           "no_pesanan": "587458107613021816",
           "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 30/11/2026",
+      "items": [
+        {
+          "nama": "",
+          "qty": 1,
+          "no_pesanan": "",
+          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
