@@ -156,6 +156,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO"
+        },
+        {
+          "nama": "CF 310",
+          "qty": 1,
+          "no_pesanan": "587479498775496540",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
