@@ -12,7 +12,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -29,7 +30,7 @@
           "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Pinjam jika ada"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "RUBY 280",
@@ -41,7 +42,7 @@
           "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Pinjam jika ada"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "ENC 4",
@@ -52,7 +53,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "tunggu supir crown"
         },
         {
           "nama": "DH 10",
@@ -63,7 +65,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "REQ VIDEO QC SEBELUM KIRIM",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "CF 310",
@@ -74,7 +77,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         },
         {
           "nama": "DH 10",
@@ -85,7 +89,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "AB 208",
@@ -96,7 +101,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         }
       ]
     },
@@ -112,7 +118,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "1400PT & 1418PT",
@@ -123,7 +130,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "CF 210",
@@ -134,7 +142,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "AP 6430",
@@ -145,7 +154,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -161,7 +171,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "AB 318",
@@ -172,7 +183,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "stok MBP"
         },
         {
           "nama": "ET 5015",
@@ -183,7 +195,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "DH 10",
@@ -194,7 +207,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -210,7 +224,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "HR 9",
@@ -221,7 +236,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     }
