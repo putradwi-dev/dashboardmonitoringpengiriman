@@ -142,11 +142,22 @@
       "grup": "SHOPE MT 30/11/2026",
       "items": [
         {
-          "nama": "",
+          "nama": "LB 20",
           "qty": 1,
-          "no_pesanan": "",
+          "no_pesanan": "261129H11HGJSP",
           "ekspedisi": "JNE",
           "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "AB 318",
+          "qty": 1,
+          "no_pesanan": "261129J4B2RP70",
+          "ekspedisi": "J&T",
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
