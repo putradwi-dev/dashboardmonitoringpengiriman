@@ -111,6 +111,44 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 30/11/2026",
+      "items": [
+        {
+          "nama": "FZ 500",
+          "qty": 1,
+          "no_pesanan": "587434447058863466",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "1400PT & 1418PT",
+          "qty": 1,
+          "no_pesanan": "587442641816553470",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "CF 210",
+          "qty": 1,
+          "no_pesanan": "587458107613021816",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
