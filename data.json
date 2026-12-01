@@ -129,7 +129,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "tunggu buka paket"
         },
         {
           "nama": "DH 10",
@@ -141,7 +141,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "supir getra ke MBG"
         }
       ]
     }
