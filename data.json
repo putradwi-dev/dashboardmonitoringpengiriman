@@ -120,18 +120,6 @@
           "no_do": "DO-202612/00151"
         },
         {
-          "nama": "GC 388",
-          "qty": 1,
-          "no_pesanan": "261201Q8HUKE7P",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu buka paket"
-        },
-        {
           "nama": "DH 10",
           "qty": 1,
           "no_pesanan": "261201QEWNR9K9",
@@ -141,7 +129,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "supir getra ke MBG"
+          "no_do": "TUNGGU DO"
         }
       ]
     }
