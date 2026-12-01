@@ -34,46 +34,6 @@
       ]
     },
     {
-      "grup": "SHOPE ADT 30/11/2026",
-      "items": [
-        {
-          "nama": "BTY 7120",
-          "qty": 1,
-          "no_pesanan": "261129K4WK6JK6",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO"
-        },
-        {
-          "nama": "HR 9",
-          "qty": 1,
-          "no_pesanan": "261130MTUDKH89",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO"
-        },
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "261130N2GDP40K",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 1/12/2026",
       "items": [
         {
