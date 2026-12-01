@@ -35,6 +35,39 @@
       ]
     },
     {
+      "grup": "OFFLINE 30/11/2026",
+      "items": [
+        {
+          "nama": "AGATE 200 & CF 110",
+          "qty": 1,
+          "no_pesanan": "PT. OTOPIA BERKEMBANG BERSAMA",
+          "ekspedisi": "KURIR TOKO",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "KIRIM 1/12/2026 ATAU 2/12/2026",
+          "potong_stok": false,
+          "no_do": ""
+        }
+      ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 1/12/2026",
+      "items": [
+        {
+          "nama": "CF 110",
+          "qty": 1,
+          "no_pesanan": "587496682668721347",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE MT 1/12/2026",
       "items": [
         {
@@ -84,23 +117,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO"
-        }
-      ]
-    },
-    {
-      "grup": "OFFLINE 30/11/2026",
-      "items": [
+        },
         {
-          "nama": "AGATE 200 & CF 110",
+          "nama": "GC 388",
           "qty": 1,
-          "no_pesanan": "PT. OTOPIA BERKEMBANG BERSAMA",
-          "ekspedisi": "KURIR TOKO",
+          "no_pesanan": "261201Q8HUKE7P",
+          "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
-          "catatan_manual": "KIRIM 1/12/2026 ATAU 2/12/2026",
-          "potong_stok": false,
-          "no_do": ""
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
