@@ -1,112 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA ADT 28/11/2026",
-      "items": [
-        {
-          "nama": "HIS 300MH",
-          "qty": 2,
-          "no_pesanan": "587433951989368062",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/16920"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 28/11/2026",
-      "items": [
-        {
-          "nama": "HIS 300PC",
-          "qty": 1,
-          "no_pesanan": "261127E0YFW4BJ",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/16920"
-        },
-        {
-          "nama": "RUBY 280",
-          "qty": 1,
-          "no_pesanan": "261127EB8AR2TP",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/16920"
-        },
-        {
-          "nama": "ENC 4",
-          "qty": 1,
-          "no_pesanan": "261128FM7BUT7U",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu supir crown"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261128FMTUHHAM",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "REQ VIDEO QC SEBELUM KIRIM",
-          "potong_stok": false,
-          "no_do": "DO-202611/16920"
-        },
-        {
-          "nama": "CF 310",
-          "qty": 1,
-          "no_pesanan": "261128FPSBEWYU",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261128FT521GTF",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/16920"
-        },
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261128FVKUJFFK",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 30/11/2026",
       "items": [
         {
@@ -126,42 +20,6 @@
       "grup": "SHOPE MT 30/11/2026",
       "items": [
         {
-          "nama": "LB 20",
-          "qty": 1,
-          "no_pesanan": "261129H11HGJSP",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/16924"
-        },
-        {
-          "nama": "AB 318",
-          "qty": 1,
-          "no_pesanan": "261129J4B2RP70",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "stok MBP"
-        },
-        {
-          "nama": "ET 5015",
-          "qty": 1,
-          "no_pesanan": "261129K8D203QR",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO"
-        },
-        {
           "nama": "DH 10",
           "qty": 1,
           "no_pesanan": "261130MWN19NAF",
@@ -172,17 +30,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO"
-        },
-        {
-          "nama": "ET SP01",
-          "qty": 1,
-          "no_pesanan": "261130N2ERAH00",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
         }
       ]
     },
