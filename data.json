@@ -63,7 +63,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "stok di mbg"
         }
       ]
     },
@@ -80,7 +81,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu do dan buka paket"
+          "no_do": "supir getra ke mbg"
         },
         {
           "nama": "UCC 150",
@@ -92,7 +93,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu"
+          "no_do": "DO-202612/00361"
         },
         {
           "nama": "TOPAZ 600",
@@ -116,7 +117,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202612/00151"
         },
         {
           "nama": "GC 388",
@@ -127,7 +128,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "DH 10",
@@ -138,7 +140,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     }
