@@ -1,40 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 30/11/2026",
-      "items": [
-        {
-          "nama": "CF 310",
-          "qty": 1,
-          "no_pesanan": "587479498775496540",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 30/11/2026",
-      "items": [
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261130MWN19NAF",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202611/17012"
-        }
-      ]
-    },
-    {
       "grup": "OFFLINE 30/11/2026",
       "items": [
         {
@@ -52,84 +18,40 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 1/12/2026",
+      "grup": "SHOPE MT 2/12/2026",
       "items": [
         {
-          "nama": "CF 110",
+          "nama": "EXPO 37",
           "qty": 1,
-          "no_pesanan": "587496682668721347",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "stok di mbg"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 1/12/2026",
-      "items": [
-        {
-          "nama": "KS 778 & ICE 300SC",
-          "qty": 1,
-          "no_pesanan": "261130N6ET7F8G",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "supir getra ke mbg"
-        },
-        {
-          "nama": "UCC 150",
-          "qty": 1,
-          "no_pesanan": "261130N7QQN6XW",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/00361"
-        },
-        {
-          "nama": "TOPAZ 600",
-          "qty": 1,
-          "no_pesanan": "261130NU0RG06B",
+          "no_pesanan": "261202S85URJ6H",
           "ekspedisi": "JNE",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
+          "potong_stok": false
         },
         {
-          "nama": "ET 5015",
+          "nama": "RTW 120L 5",
           "qty": 1,
-          "no_pesanan": "261201PS9HMKWN",
+          "no_pesanan": "261202SAKSJU5E",
           "ekspedisi": "J&T",
-          "kayu": false,
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/00151"
+          "potong_stok": false
         },
         {
-          "nama": "DH 10",
+          "nama": "SD 516B",
           "qty": 1,
-          "no_pesanan": "261201QEWNR9K9",
+          "no_pesanan": "261202SEQ5BQMS",
           "ekspedisi": "JNE",
-          "kayu": false,
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "potong_stok": false
         }
       ]
     }
