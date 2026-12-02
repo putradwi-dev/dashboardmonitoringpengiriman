@@ -105,6 +105,22 @@
           "no_do": "po ke mbg"
         }
       ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 3/12/2026",
+      "items": [
+        {
+          "nama": "102G & SST 1585",
+          "qty": 1,
+          "no_pesanan": "261201QHPKG8H7",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
