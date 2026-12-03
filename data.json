@@ -12,7 +12,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/01785"
         }
       ]
     },
@@ -28,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/01785 dan po ke mbg"
         },
         {
           "nama": "AB 318",
@@ -39,7 +41,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/01885"
         },
         {
           "nama": "BH15C",
@@ -50,7 +53,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/01785"
         },
         {
           "nama": "TOPAZ 600",
@@ -61,7 +65,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/01951"
         },
         {
           "nama": "KS 10000",
@@ -72,7 +77,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "AB 318",
@@ -83,7 +89,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "ET 5015",
@@ -94,7 +101,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         }
       ]
     }
