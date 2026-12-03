@@ -97,22 +97,6 @@
           "potong_stok": false
         }
       ]
-    },
-    {
-      "grup": "SHOPE TANGSEL 3/12/2026",
-      "items": [
-        {
-          "nama": "LOYANG 3CM",
-          "qty": 6,
-          "no_pesanan": "261203V39DMSFX",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        }
-      ]
     }
   ],
   "stok_tangerang": [
