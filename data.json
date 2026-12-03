@@ -18,96 +18,23 @@
       ]
     },
     {
-      "grup": "SHOPE MT 2/12/2026",
+      "grup": "TOKOPEDIA MT 3/12/2026",
       "items": [
         {
-          "nama": "EXPO 37",
-          "qty": 1,
-          "no_pesanan": "261202S85URJ6H",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "stok MBP"
-        },
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "261202SAKSJU5E",
+          "nama": "AP 6430",
+          "qty": 4,
+          "no_pesanan": "587527555401090468",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/00982"
-        },
-        {
-          "nama": "SD 516B",
-          "qty": 1,
-          "no_pesanan": "261202SEQ5BQMS",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/00982"
-        },
-        {
-          "nama": "AB 318",
-          "qty": 1,
-          "no_pesanan": "261202SX08502C",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu do"
-        },
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "261202SXKAFTK0",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu do"
-        },
-        {
-          "nama": "RTW 160L 5",
-          "qty": 1,
-          "no_pesanan": "261202SXP0ADRR",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu do"
-        },
-        {
-          "nama": "GM GF 71 + REGULATOR",
-          "qty": 1,
-          "no_pesanan": "261202T3658YEV",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "po ke mbg"
+          "potong_stok": false
         }
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 3/12/2026",
+      "grup": "SHOPE MT 3/12/2026",
       "items": [
         {
           "nama": "102G & SST 1585",
@@ -115,6 +42,17 @@
           "no_pesanan": "261201QHPKG8H7",
           "ekspedisi": "J&T",
           "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "",
+          "qty": 1,
+          "no_pesanan": "",
+          "ekspedisi": "JNE",
+          "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
