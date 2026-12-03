@@ -37,7 +37,7 @@
           "qty": 1,
           "no_pesanan": "261202TRQXY7J0",
           "ekspedisi": "JNE",
-          "kayu": false,
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
