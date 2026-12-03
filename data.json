@@ -103,6 +103,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/02017"
+        },
+        {
+          "nama": "RESI SAJA",
+          "qty": 1,
+          "no_pesanan": "261203VQ1PV8U3",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
