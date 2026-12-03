@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "OFFLINE 30/11/2026",
-      "items": [
-        {
-          "nama": "AGATE 200 & CF 110",
-          "qty": 1,
-          "no_pesanan": "PT. OTOPIA BERKEMBANG BERSAMA",
-          "ekspedisi": "KURIR TOKO",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "KIRIM 1/12/2026 ATAU 2/12/2026",
-          "potong_stok": false,
-          "no_do": "sedang dikirim"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 3/12/2026",
       "items": [
         {
