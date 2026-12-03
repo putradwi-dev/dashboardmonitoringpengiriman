@@ -48,10 +48,32 @@
           "potong_stok": false
         },
         {
-          "nama": "",
+          "nama": "AB 318",
           "qty": 1,
-          "no_pesanan": "",
+          "no_pesanan": "261202THRGA768",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "AB 318",
+          "qty": 1,
+          "no_pesanan": "261202TRQXY7J0",
           "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "BH15C",
+          "qty": 1,
+          "no_pesanan": "261202TW5X8DDG",
+          "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
