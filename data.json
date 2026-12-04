@@ -29,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/02544"
         },
         {
           "nama": "CF 310",
@@ -40,7 +41,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "stok MBP"
         },
         {
           "nama": "SJ 8564B",
@@ -51,7 +53,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "tunggu do"
         },
         {
           "nama": "SJ 8564B",
@@ -62,7 +65,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "tunggu do"
         }
       ]
     },
@@ -78,7 +82,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/02544"
         },
         {
           "nama": "GM ED 12",
@@ -89,7 +94,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "po ke mbg"
         }
       ]
     },
@@ -105,7 +111,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "KIRIM HARI SENIN 7/12/2026",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "po ke mbg"
         }
       ]
     }
