@@ -67,6 +67,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "tunggu do"
+        },
+        {
+          "nama": "1520PT",
+          "qty": 12,
+          "no_pesanan": "587567890166809713",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
