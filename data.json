@@ -16,78 +16,6 @@
           "no_do": "DO-202612/01785 dan po ke mbg"
         },
         {
-          "nama": "AB 318",
-          "qty": 1,
-          "no_pesanan": "261202TRQXY7J0",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/01885"
-        },
-        {
-          "nama": "BH15C",
-          "qty": 1,
-          "no_pesanan": "261202TW5X8DDG",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/01785"
-        },
-        {
-          "nama": "TOPAZ 600",
-          "qty": 1,
-          "no_pesanan": "261203V4J4E3A5",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/01951"
-        },
-        {
-          "nama": "KS 10000",
-          "qty": 1,
-          "no_pesanan": "261202TA87S8U4",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/02017"
-        },
-        {
-          "nama": "AB 318",
-          "qty": 1,
-          "no_pesanan": "261202THRGA768",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/02017"
-        },
-        {
-          "nama": "ET 5015",
-          "qty": 1,
-          "no_pesanan": "261203V2GK9U4P",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/02017"
-        },
-        {
           "nama": "RESI SAJA",
           "qty": 1,
           "no_pesanan": "261203VQ1PV8U3",
@@ -120,6 +48,22 @@
           "no_pesanan": "587559731859588927",
           "ekspedisi": "J&T",
           "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 4/12/2026",
+      "items": [
+        {
+          "nama": "LB 20",
+          "qty": 1,
+          "no_pesanan": "261203VX6NVYPR",
+          "ekspedisi": "J&T",
+          "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
