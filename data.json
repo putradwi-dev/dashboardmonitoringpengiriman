@@ -14,6 +14,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/01785 dan po ke mbg"
+        },
+        {
+          "nama": "Sj 8564B",
+          "qty": 3,
+          "no_pesanan": "587562639764194931",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
