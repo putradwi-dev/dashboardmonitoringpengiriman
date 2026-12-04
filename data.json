@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU SUPIR GETRA"
+          "no_do": "DO-202612/02544"
         },
         {
           "nama": "CF 310",
@@ -54,7 +54,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU SUPIR GETRA"
+          "no_do": "tunggu do"
         },
         {
           "nama": "SJ 8564B",
@@ -66,12 +66,23 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU SUPIR GETRA"
+          "no_do": "tunggu do"
         },
         {
           "nama": "1520PT",
           "qty": 12,
           "no_pesanan": "587567890166809713",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "1520PT",
+          "qty": 12,
+          "no_pesanan": "587567861136458865",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
@@ -94,7 +105,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU SUPIR GETRA"
+          "no_do": "DO-202612/02544"
         },
         {
           "nama": "GM ED 12",
