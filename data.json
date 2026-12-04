@@ -59,6 +59,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "OFFLINE 4/12/2026",
+      "items": [
+        {
+          "nama": "ST 32",
+          "qty": 1,
+          "no_pesanan": "Kepala Kantor Bank Indonesia Provinsi Banten",
+          "ekspedisi": "KURIR TOKO",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "KIRIM HARI SENIN 7/12/2026",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
