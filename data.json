@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 3/12/2026",
-      "items": [
-        {
-          "nama": "AP 6430",
-          "qty": 4,
-          "no_pesanan": "587527555401090468",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/01785"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 3/12/2026",
       "items": [
         {
@@ -110,6 +93,33 @@
           "no_pesanan": "261203VQ1PV8U3",
           "ekspedisi": "J&T",
           "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 4/12/2026",
+      "items": [
+        {
+          "nama": "OL 4B",
+          "qty": 1,
+          "no_pesanan": "587551787538482933",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "CF 310",
+          "qty": 1,
+          "no_pesanan": "587559731859588927",
+          "ekspedisi": "J&T",
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
