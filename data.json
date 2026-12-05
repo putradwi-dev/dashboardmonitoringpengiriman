@@ -124,7 +124,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "Nomer DO Senin"
         },
         {
           "nama": "1520PT",
@@ -136,7 +136,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "Nomer DO Senin"
         },
         {
           "nama": "CF 310",
@@ -148,7 +148,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "STOK MBP"
         },
         {
           "nama": "GF 71",
@@ -160,7 +160,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "Nomer DO Senin"
         }
       ]
     },
@@ -177,7 +177,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "Nomer DO Senin"
         },
         {
           "nama": "ICE 300SC",
@@ -189,7 +189,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "Nomer DO Senin"
         }
       ]
     }
