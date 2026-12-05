@@ -138,6 +138,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE ADT 7/12/2026",
+      "items": [
+        {
+          "nama": "D200",
+          "qty": 1,
+          "no_pesanan": "26120555DDY5VB",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
