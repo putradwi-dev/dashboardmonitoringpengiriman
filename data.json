@@ -1,35 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "SHOPE MT 4/12/2026",
-      "items": [
-        {
-          "nama": "LB 20",
-          "qty": 1,
-          "no_pesanan": "261203VX6NVYPR",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        },
-        {
-          "nama": "GM ED 12",
-          "qty": 1,
-          "no_pesanan": "2612041TU4362U",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "po ke mbg"
-        }
-      ]
-    },
-    {
       "grup": "OFFLINE 4/12/2026",
       "items": [
         {
@@ -149,6 +120,22 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Nomer DO Senin"
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 7/12/2026",
+      "items": [
+        {
+          "nama": "ST 02",
+          "qty": 1,
+          "no_pesanan": "2612054WSQSNC8",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
