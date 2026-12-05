@@ -1,71 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 4/12/2026",
-      "items": [
-        {
-          "nama": "OL 4B",
-          "qty": 1,
-          "no_pesanan": "587551787538482933",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        },
-        {
-          "nama": "SJ 8564B",
-          "qty": 3,
-          "no_pesanan": "587562639764194931",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        },
-        {
-          "nama": "SJ 8564B",
-          "qty": 4,
-          "no_pesanan": "587565703047054628",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        },
-        {
-          "nama": "1520PT",
-          "qty": 12,
-          "no_pesanan": "587567890166809713",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        },
-        {
-          "nama": "1520PT",
-          "qty": 12,
-          "no_pesanan": "587567861136458865",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUnggu supir getra"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 4/12/2026",
       "items": [
         {
@@ -137,18 +72,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Nomer DO Senin"
-        },
-        {
-          "nama": "CF 310",
-          "qty": 1,
-          "no_pesanan": "587569677107562332",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
         },
         {
           "nama": "GF 71",
