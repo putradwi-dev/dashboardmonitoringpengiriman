@@ -171,7 +171,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Nomer DO Senin"
         },
         {
           "nama": "ET MF JZ 510",
@@ -182,7 +183,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Nomer DO Senin"
         },
         {
           "nama": "BGNT 18",
@@ -193,7 +195,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Nomer DO Senin"
         }
       ]
     },
