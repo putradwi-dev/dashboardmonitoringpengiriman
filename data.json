@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "SHOPE MT 3/12/2026",
-      "items": [
-        {
-          "nama": "102G & SST 1585",
-          "qty": 1,
-          "no_pesanan": "261201QHPKG8H7",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/01785 dan po ke mbg"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 4/12/2026",
       "items": [
         {
@@ -89,7 +72,7 @@
           "no_pesanan": "261203VX6NVYPR",
           "ekspedisi": "J&T",
           "kayu": false,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -101,7 +84,7 @@
           "no_pesanan": "2612041TU4362U",
           "ekspedisi": "JNE",
           "kayu": true,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -166,6 +149,33 @@
           "nama": "GF 71",
           "qty": 1,
           "no_pesanan": "587579893551367245",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 5/12/2026",
+      "items": [
+        {
+          "nama": "ST 02",
+          "qty": 1,
+          "no_pesanan": "2612052VX7XN66",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "ICE 300SC",
+          "qty": 1,
+          "no_pesanan": "2612053P0C4J85",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
