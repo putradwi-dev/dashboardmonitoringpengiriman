@@ -136,6 +136,17 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
+        },
+        {
+          "nama": "E 181401",
+          "qty": 1,
+          "no_pesanan": "261206639U8MQT",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
@@ -146,6 +157,17 @@
           "nama": "D200",
           "qty": 1,
           "no_pesanan": "26120555DDY5VB",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "RTW 120L 5",
+          "qty": 1,
+          "no_pesanan": "2612066MV1CNCY",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
