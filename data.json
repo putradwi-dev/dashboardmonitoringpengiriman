@@ -104,7 +104,7 @@
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
-          "batal": false,
+          "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Nomer DO Senin"
