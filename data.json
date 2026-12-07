@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "1520PT",
@@ -42,7 +42,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "GF 71",
@@ -54,7 +54,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "ET MF JZ 510",
@@ -66,7 +66,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "ET MF JZ 510",
@@ -78,7 +78,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "BGNT 18",
@@ -90,7 +90,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "ICE 300SC",
@@ -119,7 +119,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Nomer DO Senin"
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -135,7 +135,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "EH 181401",
@@ -146,7 +147,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "AB 506",
@@ -157,7 +159,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -173,7 +176,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "RTW 120L 5",
@@ -184,7 +188,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     }
