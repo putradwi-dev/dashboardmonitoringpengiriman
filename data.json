@@ -124,6 +124,22 @@
       ]
     },
     {
+      "grup": "TOKOPEDIA ADT 7/12/2026",
+      "items": [
+        {
+          "nama": "BH24 & BH48",
+          "qty": 1,
+          "no_pesanan": "587630906833601582",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE MT 7/12/2026",
       "items": [
         {
