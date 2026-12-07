@@ -166,17 +166,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/03302"
-        },
-        {
-          "nama": "EXPO 90CVD",
-          "qty": 1,
-          "no_pesanan": "2612079H1VYP82",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
         }
       ]
     },
