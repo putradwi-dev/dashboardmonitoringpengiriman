@@ -434,17 +434,24 @@
                 // Jika tanggal berbeda, buat satu Card Utama (Kotak Pembungkus) untuk tanggal tersebut
                 if (currentDateStr && currentDateStr !== lastDateStr) {
                     lastDateStr = currentDateStr;
+                    const safeDateId = currentDateStr.replace(/[^a-zA-Z0-9]/g, '-');
 
                     currentDateCard = document.createElement('div');
-                    currentDateCard.className = "bg-white p-4 sm:p-6 rounded-2xl border-2 border-stone-900 shadow-sm space-y-6 mb-8";
+                    currentDateCard.className = "date-card bg-white p-4 sm:p-6 rounded-2xl border-2 border-stone-900 shadow-sm space-y-5 mb-8 transition-all";
+                    currentDateCard.setAttribute('data-date', currentDateStr);
                     
                     currentDateCard.innerHTML = `
-                        <div class="flex items-center gap-3 pb-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-1">
                             <div class="bg-stone-900 text-amber-50 px-4 py-2 rounded-xl text-sm sm:text-base font-extrabold uppercase tracking-wide shadow-sm">
                                 📅 Tanggal Pesanan Masuk: ${currentDateStr}
                             </div>
+                            <button type="button" id="toggle-btn-${safeDateId}" onclick="toggleDateCard('${safeDateId}')" aria-expanded="true"
+                                    class="no-print inline-flex items-center gap-1.5 bg-[#faf7f2] hover:bg-amber-100/70 text-stone-800 border border-amber-300 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer shadow-2xs">
+                                <span id="toggle-icon-${safeDateId}" class="inline-block transition-transform duration-200">▾</span>
+                                <span id="toggle-label-${safeDateId}">Lipat</span>
+                            </button>
                         </div>
-                        <div class="space-y-6 store-tables-container"></div>
+                        <div id="date-body-${safeDateId}" class="space-y-6 store-tables-container"></div>
                     `;
                     container.appendChild(currentDateCard);
                     storeContainer = currentDateCard.querySelector('.store-tables-container');
@@ -792,8 +799,42 @@
             });
         }
 
+
+        function toggleDateCard(safeDateId, forceExpand = null) {
+            const bodyEl = document.getElementById(`date-body-${safeDateId}`);
+            const btnEl = document.getElementById(`toggle-btn-${safeDateId}`);
+            const iconEl = document.getElementById(`toggle-icon-${safeDateId}`);
+            const labelEl = document.getElementById(`toggle-label-${safeDateId}`);
+            if (!bodyEl || !btnEl) return;
+
+            const isCurrentlyCollapsed = bodyEl.classList.contains('hidden');
+            const shouldExpand = (typeof forceExpand === 'boolean') ? forceExpand : isCurrentlyCollapsed;
+
+            if (shouldExpand) {
+                bodyEl.classList.remove('hidden');
+                btnEl.setAttribute('aria-expanded', 'true');
+                if (iconEl) iconEl.textContent = '▾';
+                if (labelEl) labelEl.textContent = 'Lipat';
+            } else {
+                bodyEl.classList.add('hidden');
+                btnEl.setAttribute('aria-expanded', 'false');
+                if (iconEl) iconEl.textContent = '▸';
+                if (labelEl) labelEl.textContent = 'Buka';
+            }
+        }
+
+        function expandAllDateCards() {
+            document.querySelectorAll('#container-belum-kirim [id^="date-body-"]').forEach((bodyEl) => {
+                const safeDateId = bodyEl.id.replace('date-body-', '');
+                toggleDateCard(safeDateId, true);
+            });
+        }
+
         function filterItems() {
             const query = document.getElementById('searchInput').value.toLowerCase();
+            if (query.trim() !== '') {
+                expandAllDateCards();
+            }
             const rows = document.querySelectorAll('.item-row');
 
             rows.forEach(row => {
@@ -807,6 +848,9 @@
         }
 
         function filterBy(type, event) {
+            if (type !== 'all') {
+                expandAllDateCards();
+            }
             const rows = document.querySelectorAll('#container-belum-kirim .item-row');
             const filterBtns = document.querySelectorAll('.filter-btn');
 
