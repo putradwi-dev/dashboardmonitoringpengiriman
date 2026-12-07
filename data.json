@@ -166,18 +166,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/03302"
-        },
-        {
-          "nama": "AB 506",
-          "qty": 1,
-          "no_pesanan": "2612066WYYKFX5",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
         }
       ]
     },
