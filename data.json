@@ -79,6 +79,22 @@
           "no_do": "DO-202612/02376"
         }
       ]
+    },
+    {
+      "grup": "TOKOPEDIA ADT 9/12/2026",
+      "items": [
+        {
+          "nama": "BH 48",
+          "qty": 1,
+          "no_pesanan": "587659436601279691",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
