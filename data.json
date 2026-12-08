@@ -52,6 +52,22 @@
       ]
     },
     {
+      "grup": "SHOPE MT 8/12/2026",
+      "items": [
+        {
+          "nama": "GF 523",
+          "qty": 1,
+          "no_pesanan": "261208BE1DHRCN",
+          "ekspedisi": "JNE",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE ADT 8/12/2026",
       "items": [
         {
