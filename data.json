@@ -35,102 +35,15 @@
       ]
     },
     {
-      "grup": "SHOPE MT 5/12/2026",
-      "items": [
-        {
-          "nama": "ST 02",
-          "qty": 1,
-          "no_pesanan": "2612052VX7XN66",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        },
-        {
-          "nama": "ICE 300SC",
-          "qty": 1,
-          "no_pesanan": "2612053P0C4J85",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA ADT 7/12/2026",
-      "items": [
-        {
-          "nama": "BH24 & BH48",
-          "qty": 1,
-          "no_pesanan": "587630906833601582",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03591"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 7/12/2026",
-      "items": [
-        {
-          "nama": "ST 02",
-          "qty": 1,
-          "no_pesanan": "2612054WSQSNC8",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        },
-        {
-          "nama": "EH 181401",
-          "qty": 1,
-          "no_pesanan": "261206639U8MQT",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE ADT 7/12/2026",
       "items": [
-        {
-          "nama": "D200",
-          "qty": 1,
-          "no_pesanan": "26120555DDY5VB",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        },
         {
           "nama": "RTW 120L 5",
           "qty": 1,
           "no_pesanan": "2612066MV1CNCY",
           "ekspedisi": "J&T",
           "kayu": true,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -139,19 +52,18 @@
       ]
     },
     {
-      "grup": "SHOPE TANGSEL 7/12/2026",
+      "grup": "SHOPE ADT 8/12/2026",
       "items": [
         {
-          "nama": "LOYANG 3CM",
-          "qty": 6,
-          "no_pesanan": "26120783S41AAA",
+          "nama": "CF 210",
+          "qty": 1,
+          "no_pesanan": "2612079TXNKE6S",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO ke MBG"
+          "potong_stok": false
         }
       ]
     }
