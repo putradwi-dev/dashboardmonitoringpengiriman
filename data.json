@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "OFFLINE 4/12/2026",
-      "items": [
-        {
-          "nama": "ST 32",
-          "qty": 1,
-          "no_pesanan": "Kepala Kantor Bank Indonesia Provinsi Banten",
-          "ekspedisi": "KURIR TOKO",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "KIRIM HARI INI 7/12/2026",
-          "potong_stok": false,
-          "no_do": "po ke mbg"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 5/12/2026",
       "items": [
         {
@@ -65,6 +48,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "tunggu"
+        },
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261208BK82G6AA",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
