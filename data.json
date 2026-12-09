@@ -76,6 +76,28 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "stok MBP"
+        },
+        {
+          "nama": "ET 5015",
+          "qty": 1,
+          "no_pesanan": "261209E9Q1E776",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "ET 5015",
+          "qty": 1,
+          "no_pesanan": "261209EBYPED16",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
