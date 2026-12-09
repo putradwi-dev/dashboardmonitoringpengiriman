@@ -161,6 +161,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "STOK MBP"
+        },
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261209EN8UJQS1",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
