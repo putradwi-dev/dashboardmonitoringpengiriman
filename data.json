@@ -113,6 +113,28 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05689"
+        },
+        {
+          "nama": "HR 9",
+          "qty": 1,
+          "no_pesanan": "261209EHEFRNNK",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "RTW 100lL 3CH",
+          "qty": 1,
+          "no_pesanan": "261209EHF9GENV",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
