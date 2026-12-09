@@ -34,6 +34,22 @@
       ]
     },
     {
+      "grup": "SHOPE MT 9/12/2026",
+      "items": [
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261208CRV7P2KP",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE ADT 9/12/2026",
       "items": [
         {
