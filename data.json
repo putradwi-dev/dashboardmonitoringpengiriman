@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "Dibawa supir MBG"
+          "no_do": "barang di tangerang"
         }
       ]
     },
@@ -149,6 +149,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05812"
+        },
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261209ENE76A7Q",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
