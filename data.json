@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "barang di tangerang"
+          "no_do": "Dibawa supir MBG"
         }
       ]
     },
@@ -123,7 +123,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05812"
         },
         {
           "nama": "RTW 100lL 3CH",
@@ -134,7 +135,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05812"
         },
         {
           "nama": "GM B20",
@@ -145,7 +147,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05812"
         }
       ]
     },
