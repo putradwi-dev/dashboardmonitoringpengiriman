@@ -18,40 +18,6 @@
       ]
     },
     {
-      "grup": "SHOPE ADT 7/12/2026",
-      "items": [
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "2612066MV1CNCY",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO ke MBG"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE ADT 8/12/2026",
-      "items": [
-        {
-          "nama": "CF 210",
-          "qty": 1,
-          "no_pesanan": "2612079TXNKE6S",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/02376"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA ADT 9/12/2026",
       "items": [
         {
@@ -60,6 +26,22 @@
           "no_pesanan": "587659436601279691",
           "ekspedisi": "JNE",
           "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE ADT 9/12/2026",
+      "items": [
+        {
+          "nama": "GF 633",
+          "qty": 1,
+          "no_pesanan": "261208CJ4D7125",
+          "ekspedisi": "JNE",
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
