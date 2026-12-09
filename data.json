@@ -29,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "barang di tangerang"
         }
       ]
     },
@@ -58,7 +59,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "DO-202612/05606"
         }
       ]
     },
@@ -86,7 +87,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05659"
         },
         {
           "nama": "ET 5015",
@@ -97,7 +99,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05659"
         },
         {
           "nama": "POLARIS",
@@ -108,7 +111,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/05689"
         }
       ]
     },
@@ -137,7 +141,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": ""
+          "no_do": "DO-202612/05606"
         }
       ]
     }
