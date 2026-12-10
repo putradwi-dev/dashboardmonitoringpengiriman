@@ -125,6 +125,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Po ke MBG"
+        },
+        {
+          "nama": "ET MF JZ 520",
+          "qty": 1,
+          "no_pesanan": "587699363413591409",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
