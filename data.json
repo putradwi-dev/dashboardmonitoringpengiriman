@@ -1,40 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 5/12/2026",
-      "items": [
-        {
-          "nama": "ET MF JZ 520",
-          "qty": 1,
-          "no_pesanan": "587584264736376596",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/03302"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA MT 9/12/2026",
-      "items": [
-        {
-          "nama": "CF 210",
-          "qty": 1,
-          "no_pesanan": "587677230010894257",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Dibawa Supir MBG"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA ADT 9/12/2026",
       "items": [
         {
@@ -67,18 +33,6 @@
       "grup": "SHOPE MT 9/12/2026",
       "items": [
         {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261208CRV7P2KP",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "stok MBP"
-        },
-        {
           "nama": "ET 5015",
           "qty": 1,
           "no_pesanan": "261209E9Q1E776",
@@ -89,30 +43,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05659"
-        },
-        {
-          "nama": "ET 5015",
-          "qty": 1,
-          "no_pesanan": "261209EBYPED16",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05659"
-        },
-        {
-          "nama": "POLARIS",
-          "qty": 1,
-          "no_pesanan": "261209EDQPD6V0",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05689"
         },
         {
           "nama": "HR 9",
@@ -137,42 +67,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05812"
-        },
-        {
-          "nama": "GM B20",
-          "qty": 1,
-          "no_pesanan": "261209EKQH8CND",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO Ke MBG"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261209ENE76A7Q",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261209EN8UJQS1",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
         }
       ]
     },
@@ -202,6 +96,44 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05606"
+        }
+      ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 10/12/2026",
+      "items": [
+        {
+          "nama": "1520PT",
+          "qty": 6,
+          "no_pesanan": "587680970721101112",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "LOYANG 3CM",
+          "qty": 5,
+          "no_pesanan": "587692321820214493",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "LOYANG 3CM",
+          "qty": 4,
+          "no_pesanan": "587692435157124317",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
