@@ -185,6 +185,22 @@
           "no_do": "PO KE MBG"
         }
       ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 11/12/2026",
+      "items": [
+        {
+          "nama": "AP 6430P",
+          "qty": 3,
+          "no_pesanan": "587702975879873657",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
