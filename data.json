@@ -100,7 +100,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu DO"
+          "no_do": "DO-202612/06249"
         },
         {
           "nama": "LOYANG 3CM",
@@ -140,7 +140,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/06249"
         }
       ]
     },
@@ -156,7 +157,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "PO KE MBG"
         }
       ]
     }
