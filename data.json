@@ -84,18 +84,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05397"
-        },
-        {
-          "nama": "D8SM",
-          "qty": 1,
-          "no_pesanan": "261209E2SW4JE9",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05606"
         }
       ]
     },
@@ -137,6 +125,38 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Po ke MBG"
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 10/12/2026",
+      "items": [
+        {
+          "nama": "TF 1500SN",
+          "qty": 1,
+          "no_pesanan": "261209EYK72SJK",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE TANGSEL 10/12/2026",
+      "items": [
+        {
+          "nama": "LOYANG 3CM",
+          "qty": 5,
+          "no_pesanan": "261209EX3H4WUV",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
