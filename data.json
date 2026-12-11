@@ -10,63 +10,10 @@
           "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
-          "batal": false,
+          "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05305"
-        },
-        {
-          "nama": "PV 250",
-          "qty": 2,
-          "no_pesanan": "587674604562580880",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05606"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 9/12/2026",
-      "items": [
-        {
-          "nama": "ET 5015",
-          "qty": 1,
-          "no_pesanan": "261209E9Q1E776",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05659"
-        },
-        {
-          "nama": "HR 9",
-          "qty": 1,
-          "no_pesanan": "261209EHEFRNNK",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05812"
-        },
-        {
-          "nama": "RTW 100lL 3CH",
-          "qty": 1,
-          "no_pesanan": "261209EHF9GENV",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05812"
         }
       ]
     },
@@ -84,88 +31,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/05397"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA MT 10/12/2026",
-      "items": [
-        {
-          "nama": "1520PT",
-          "qty": 6,
-          "no_pesanan": "587680970721101112",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/06249"
-        },
-        {
-          "nama": "LOYANG 3CM",
-          "qty": 5,
-          "no_pesanan": "587692321820214493",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO ke MBG"
-        },
-        {
-          "nama": "LOYANG 3CM",
-          "qty": 4,
-          "no_pesanan": "587692435157124317",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Po ke MBG"
-        },
-        {
-          "nama": "ET MF JZ 520",
-          "qty": 1,
-          "no_pesanan": "587699363413591409",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/06613"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 10/12/2026",
-      "items": [
-        {
-          "nama": "TF 1500SN",
-          "qty": 1,
-          "no_pesanan": "261209EYK72SJK",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/06249"
-        },
-        {
-          "nama": "FJ 15GC",
-          "qty": 1,
-          "no_pesanan": "261210H09SGHRC",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/06723"
         }
       ]
     },
@@ -195,6 +60,55 @@
           "no_pesanan": "587702975879873657",
           "ekspedisi": "J&T",
           "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "K233 KUNING",
+          "qty": 1,
+          "no_pesanan": "587703589733893639",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 11/12/2026",
+      "items": [
+        {
+          "nama": "TF 1000SN",
+          "qty": 1,
+          "no_pesanan": "261210HB6DGMNS",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "TFB 350SN",
+          "qty": 1,
+          "no_pesanan": "261210HGE1WJ26",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "IC 20B",
+          "qty": 1,
+          "no_pesanan": "261210HVYTFU1G",
+          "ekspedisi": "J&T",
+          "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
