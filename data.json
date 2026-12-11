@@ -1,90 +1,8 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA ADT 9/12/2026",
-      "items": [
-        {
-          "nama": "BH 48",
-          "qty": 1,
-          "no_pesanan": "587659436601279691",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/05305"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA MT 11/12/2026",
-      "items": [
-        {
-          "nama": "AP 6430P",
-          "qty": 3,
-          "no_pesanan": "587702975879873657",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07302"
-        },
-        {
-          "nama": "K233 KUNING",
-          "qty": 1,
-          "no_pesanan": "587703589733893639",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07302"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 11/12/2026",
       "items": [
-        {
-          "nama": "TF 1000SN",
-          "qty": 1,
-          "no_pesanan": "261210HB6DGMNS",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07302"
-        },
-        {
-          "nama": "TFB 350SN",
-          "qty": 1,
-          "no_pesanan": "261210HGE1WJ26",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07302"
-        },
-        {
-          "nama": "IC 20B",
-          "qty": 1,
-          "no_pesanan": "261210HVYTFU1G",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07302"
-        },
         {
           "nama": "UCC 120 2DX",
           "qty": 1,
@@ -96,18 +14,54 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "Proses Surabaya"
-        },
+        }
+      ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 12/12/2026",
+      "items": [
         {
-          "nama": "RI 260AUG",
+          "nama": "9800-12",
+          "qty": 2,
+          "no_pesanan": "587726075445413774",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 12/12/2026",
+      "items": [
+        {
+          "nama": "HR 9",
           "qty": 1,
-          "no_pesanan": "261211KAVBNQTM",
+          "no_pesanan": "261211KUH7E1GS",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE ADT 12/12/2026",
+      "items": [
+        {
+          "nama": "RTW 100L 3CH",
+          "qty": 1,
+          "no_pesanan": "261211M2YRJUA7",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/07649"
+          "potong_stok": false
         }
       ]
     }
