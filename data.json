@@ -84,6 +84,28 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/07302"
+        },
+        {
+          "nama": "UCC 120 2DX",
+          "qty": 1,
+          "no_pesanan": "261211K9M475DM",
+          "ekspedisi": "JNE",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "RI 260AUG",
+          "qty": 1,
+          "no_pesanan": "261211KAVBNQTM",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
