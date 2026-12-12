@@ -29,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "CF 210",
@@ -40,7 +41,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "CF 210",
@@ -51,7 +53,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "CF 210",
@@ -62,7 +65,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "AGATE 300",
@@ -73,7 +77,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         }
       ]
     },
@@ -89,7 +94,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "1300PH",
@@ -100,7 +106,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "DH 20",
@@ -111,7 +118,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "AB 506",
@@ -122,7 +130,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         },
         {
           "nama": "BD 202L",
@@ -133,7 +142,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "AB 208",
@@ -144,7 +154,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO SENIN"
         },
         {
           "nama": "RFL 12GD",
@@ -155,7 +166,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "RTW 120L 5",
@@ -166,7 +178,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "B 20HJ",
@@ -177,7 +190,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         },
         {
           "nama": "ET MF JZ 520",
@@ -188,7 +202,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         },
         {
           "nama": "RTW 100L 3CH",
@@ -199,7 +214,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         }
       ]
     },
@@ -215,7 +231,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO senin"
         }
       ]
     }
