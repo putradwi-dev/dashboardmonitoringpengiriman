@@ -63,6 +63,17 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
+        },
+        {
+          "nama": "AGATE 300",
+          "qty": 1,
+          "no_pesanan": "587748464054994537",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
@@ -151,6 +162,39 @@
           "qty": 1,
           "no_pesanan": "261212MNUQQYH5",
           "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "B 20HJ",
+          "qty": 1,
+          "no_pesanan": "261212NUUF0RD9",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "ET MF JZ 520",
+          "qty": 1,
+          "no_pesanan": "261212NW5Q9F6U",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "RTW 100L 3CH",
+          "qty": 1,
+          "no_pesanan": "261212NWH8BDTT",
+          "ekspedisi": "JNE",
           "kayu": true,
           "terlambat": false,
           "batal": false,
