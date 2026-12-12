@@ -2,36 +2,11 @@
   "belum_kirim": [
     {
       "grup": "SHOPE MT 11/12/2026",
-      "items": [
-        {
-          "nama": "UCC 120 2DX",
-          "qty": 1,
-          "no_pesanan": "261211K9M475DM",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Proses Surabaya"
-        }
-      ]
+      "items": []
     },
     {
       "grup": "TOKOPEDIA MT 12/12/2026",
       "items": [
-        {
-          "nama": "9800-12",
-          "qty": 2,
-          "no_pesanan": "587726075445413774",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO senin"
-        },
         {
           "nama": "CF 210",
           "qty": 1,
@@ -67,18 +42,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO senin"
-        },
-        {
-          "nama": "AGATE 300",
-          "qty": 1,
-          "no_pesanan": "587748464054994537",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
         }
       ]
     },
@@ -103,42 +66,6 @@
           "no_pesanan": "261212MK43WQSR",
           "ekspedisi": "J&T",
           "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO senin"
-        },
-        {
-          "nama": "DH 20",
-          "qty": 1,
-          "no_pesanan": "261212MN8MDV2B",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO senin"
-        },
-        {
-          "nama": "AB 506",
-          "qty": 1,
-          "no_pesanan": "261212MY91D6AM",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
-          "nama": "BD 202L",
-          "qty": 1,
-          "no_pesanan": "261212MQ0V152A",
-          "ekspedisi": "JNE",
-          "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
@@ -180,18 +107,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO senin"
-        },
-        {
-          "nama": "B 20HJ",
-          "qty": 1,
-          "no_pesanan": "261212NUUF0RD9",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
         },
         {
           "nama": "ET MF JZ 520",
