@@ -616,13 +616,13 @@
 
                     const groupedTagDesktop = isGroupedOrder
                         ? `<div class="mt-1 inline-flex items-center gap-1 bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2 py-0.5 rounded-md">
-                               <span>🔗 1 Pesanan (${splitIdx}/${splitTotal} barang)</span>
+                               <span>🔗 1 Pesanan (${splitIdx} dari ${splitTotal} jenis barang)</span>
                            </div>`
                         : '';
 
                     const groupedTagMobile = isGroupedOrder
                         ? `<span class="inline-flex items-center gap-1 bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2 py-0.5 rounded-md">
-                               🔗 1 Pesanan (${splitIdx}/${splitTotal} barang)
+                               🔗 1 Pesanan (${splitIdx} dari ${splitTotal} jenis barang)
                            </span>`
                         : '';
                     const statusObj = getItemStatus(item);
