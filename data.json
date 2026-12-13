@@ -200,14 +200,14 @@
           "potong_stok": false
         },
         {
-          "nama": "BH15C",
+          "nama": "BH15C & tes",
           "qty": 1,
           "no_pesanan": "261213Q07S6QXQ",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
-          "catatan_manual": "",
+          "catatan_manual": "TES (5PCS)",
           "potong_stok": false
         },
         {
