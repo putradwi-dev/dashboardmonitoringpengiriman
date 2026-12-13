@@ -50,7 +50,7 @@
           "no_pesanan": "261211KUH7E1GS",
           "ekspedisi": "J&T",
           "kayu": false,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
