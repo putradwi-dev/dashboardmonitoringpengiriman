@@ -233,6 +233,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE ADT 14/12/2026",
+      "items": [
+        {
+          "nama": "BD 202L",
+          "qty": 1,
+          "no_pesanan": "261213RMCPV5QS",
+          "ekspedisi": "EKS. LAINNYA",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
