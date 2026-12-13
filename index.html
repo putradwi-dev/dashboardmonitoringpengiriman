@@ -470,14 +470,15 @@
                     ? p.qty
                     : (unknownCount === 1 && knownQtySum > 0 && baseQty > knownQtySum ? remainingQty : baseQty);
 
-                // Bersihkan catatan_manual yang hanya mengulang qty part ini agar tidak berulang
+                // Jika item dipecah dari multi-barang, bersihkan catatan yang mengulang rincian qty part
                 let nextCatatan = catatanText;
-                if (p.qty !== null && nextCatatan) {
+                if (nextCatatan) {
                     const noteParts = nextCatatan.split(',').map(c => c.trim()).filter(Boolean);
                     const filteredNote = noteParts.filter(np => {
                         const upperNp = np.toUpperCase();
-                        const upperClean = p.cleanName.toUpperCase();
-                        return !(upperNp.includes(upperClean) && /\(\s*\d+\s*(?:PCS|PC|UNIT|BH|BUAH|SET|BOX|KARTON|PACK)?\s*\)/i.test(upperNp));
+                        const hasQtyTag = /\(\s*\d+\s*(?:PCS|PC|UNIT|BH|BUAH|SET|BOX|KARTON|PACK)?\s*\)/i.test(upperNp);
+                        const matchesAnyPart = parsedParts.some(pp => upperNp.includes(pp.cleanName.toUpperCase()));
+                        return !(hasQtyTag && matchesAnyPart);
                     });
                     nextCatatan = filteredNote.join(', ');
                 }
@@ -487,7 +488,8 @@
                     nama: p.cleanName,
                     qty: finalQty,
                     catatan_manual: nextCatatan,
-                    _isSplitChild: true
+                    _isSplitChild: true,
+                    _splitTotal: parsedParts.length
                 };
             });
         }
@@ -592,7 +594,37 @@
                 let mobileCards = '';
 
                 const expandedItems = getExpandedGroupItems(group);
+                const orderCountMap = {};
+                expandedItems.forEach(it => {
+                    const key = (it.no_pesanan || '').trim();
+                    if (key) orderCountMap[key] = (orderCountMap[key] || 0) + 1;
+                });
+                const orderSeenMap = {};
+
                 expandedItems.forEach(item => {
+                    const orderKey = (item.no_pesanan || '').trim();
+                    const isGroupedOrder = !!(orderKey && orderCountMap[orderKey] > 1);
+                    if (isGroupedOrder) {
+                        orderSeenMap[orderKey] = (orderSeenMap[orderKey] || 0) + 1;
+                    }
+                    const splitIdx = isGroupedOrder ? orderSeenMap[orderKey] : 0;
+                    const splitTotal = isGroupedOrder ? orderCountMap[orderKey] : 1;
+
+                    const groupedRowClass = isGroupedOrder
+                        ? 'bg-amber-50/45 border-l-4 border-l-amber-500'
+                        : 'bg-white';
+
+                    const groupedTagDesktop = isGroupedOrder
+                        ? `<div class="mt-1 inline-flex items-center gap-1 bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2 py-0.5 rounded-md">
+                               <span>🔗 1 Pesanan (${splitIdx}/${splitTotal} barang)</span>
+                           </div>`
+                        : '';
+
+                    const groupedTagMobile = isGroupedOrder
+                        ? `<span class="inline-flex items-center gap-1 bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2 py-0.5 rounded-md">
+                               🔗 1 Pesanan (${splitIdx}/${splitTotal} barang)
+                           </span>`
+                        : '';
                     const statusObj = getItemStatus(item);
                     const isKayu = statusObj.isKayu;
                     const isTerlambat = statusObj.isTerlambat;
@@ -680,8 +712,11 @@
                     const searchStr = `${item.nama} ${item.no_pesanan} ${item.ekspedisi} ${nomorDo} ${catatanManual} ${isKayu ? 'kayu' : ''} ${isTerlambat ? 'terlambat' : ''} ${isBatal ? 'batal' : ''}`.toLowerCase();
 
                     tableRows += `
-                        <tr class="item-row hover:bg-sky-100 transition-colors cursor-pointer bg-white" data-kayu="${isKayu}" data-terlambat="${isTerlambat}" data-batal="${isBatal}" data-search="${searchStr}">
-                            <td class="py-3.5 px-4 font-bold text-stone-900 text-base w-[20%]">${item.nama}</td>
+                        <tr class="item-row hover:bg-sky-100 transition-colors cursor-pointer ${groupedRowClass}" data-kayu="${isKayu}" data-terlambat="${isTerlambat}" data-batal="${isBatal}" data-search="${searchStr}">
+                            <td class="py-3.5 px-4 font-bold text-stone-900 text-base w-[20%]">
+                                <div>${item.nama}</div>
+                                ${groupedTagDesktop}
+                            </td>
                             <td class="py-3.5 px-3 font-mono text-sm sm:text-base text-stone-700 w-[16%]">
                                 <div class="inline-flex items-center gap-1.5">
                                     <span class="select-all">${item.no_pesanan}</span>
@@ -705,8 +740,11 @@
 
                     mobileCards += `
                         <div class="item-row bg-white hover:bg-sky-100 p-4 rounded-xl border border-amber-100 space-y-2.5 transition-colors cursor-pointer" data-kayu="${isKayu}" data-terlambat="${isTerlambat}" data-batal="${isBatal}" data-search="${searchStr}">
-                            <div class="flex justify-between items-start">
-                                <span class="font-bold text-stone-900 text-base sm:text-lg">${item.nama}</span>
+                            <div class="flex justify-between items-start gap-2">
+                                <div class="space-y-1">
+                                    <span class="font-bold text-stone-900 text-base sm:text-lg block">${item.nama}</span>
+                                    ${groupedTagMobile}
+                                </div>
                                 <div class="flex items-center gap-2">
                                     <span class="bg-amber-50 px-2 py-0.5 rounded-lg font-bold text-amber-900 text-xs border border-amber-200">Qty: ${itemQty}</span>
                                     ${badgeEkspedisi}
