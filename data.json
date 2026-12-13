@@ -189,25 +189,25 @@
           "potong_stok": false
         },
         {
-          "nama": "WK 180 & SJ 280",
+          "nama": "WK 180 (4pcs) & SJ 280",
           "qty": 1,
           "no_pesanan": "261212PVQME9H7",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
-          "catatan_manual": "WK 180 (4PCS)",
+          "catatan_manual": "",
           "potong_stok": false
         },
         {
-          "nama": "BH15C & tes",
+          "nama": "BH15C",
           "qty": 1,
           "no_pesanan": "261213Q07S6QXQ",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
-          "catatan_manual": "TES (5PCS)",
+          "catatan_manual": "",
           "potong_stok": false
         },
         {
