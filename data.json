@@ -13,7 +13,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "CF 210",
@@ -25,7 +25,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "CF 210",
@@ -37,7 +37,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         }
       ]
     },
@@ -54,7 +54,7 @@
           "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "1300PH",
@@ -66,7 +66,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "AB 208",
@@ -78,7 +78,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO SENIN"
+          "no_do": ""
         },
         {
           "nama": "RFL 12GD",
@@ -90,7 +90,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": ""
         },
         {
           "nama": "RTW 120L 5",
@@ -102,7 +102,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "ET MF JZ 520",
@@ -114,7 +114,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "RTW 100L 3CH",
@@ -126,7 +126,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         },
         {
           "nama": "RTW 120L 5",
@@ -137,7 +137,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/08342"
         }
       ]
     },
@@ -154,7 +155,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO senin"
+          "no_do": "DO-202612/08342"
         }
       ]
     },
@@ -170,7 +171,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         }
       ]
     },
@@ -186,7 +188,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "WK 180 (4pcs) & SJ 280",
@@ -197,7 +200,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "BH15C",
@@ -208,7 +212,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "CF 160",
@@ -219,7 +224,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "D8SM",
@@ -230,7 +236,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "CH 125M",
@@ -241,7 +248,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "B 20HJ",
@@ -252,7 +260,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "MB80RB",
@@ -263,7 +272,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         }
       ]
     },
@@ -279,7 +289,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         },
         {
           "nama": "D8SM",
@@ -290,7 +301,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": ""
         }
       ]
     }
