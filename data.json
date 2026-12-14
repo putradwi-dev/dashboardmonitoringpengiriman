@@ -173,6 +173,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/08347"
+        },
+        {
+          "nama": "SJ 854B",
+          "qty": 1,
+          "no_pesanan": "587797386342205069",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
