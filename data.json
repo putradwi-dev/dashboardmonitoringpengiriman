@@ -35,23 +35,6 @@
       ]
     },
     {
-      "grup": "SHOPE ADT 12/12/2026",
-      "items": [
-        {
-          "nama": "RTW 100L 3CH",
-          "qty": 1,
-          "no_pesanan": "261211M2YRJUA7",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 14/12/2026",
       "items": [
         {
@@ -93,19 +76,18 @@
       ]
     },
     {
-      "grup": "SHOPE ADT 14/12/2026",
+      "grup": "SHOPE MT 16/12/2026",
       "items": [
         {
-          "nama": "BD 202L",
+          "nama": "K222 HITAM",
           "qty": 1,
-          "no_pesanan": "261213RMCPV5QS",
-          "ekspedisi": "EKS. LAINNYA",
+          "no_pesanan": "261214UKA1M26E",
+          "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Pinjam besok dikirim"
+          "potong_stok": false
         }
       ]
     }
