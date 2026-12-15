@@ -6,34 +6,10 @@
         {
           "nama": "CF 210",
           "qty": 1,
-          "no_pesanan": "587727475301255130",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "CF 210",
-          "qty": 1,
           "no_pesanan": "587744434643633929",
           "ekspedisi": "J&T",
           "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "CF 210",
-          "qty": 1,
-          "no_pesanan": "587746589940876415",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -45,42 +21,6 @@
       "grup": "SHOPE MT 12/12/2026",
       "items": [
         {
-          "nama": "HR 9",
-          "qty": 1,
-          "no_pesanan": "261211KUH7E1GS",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "1300PH",
-          "qty": 1,
-          "no_pesanan": "261212MK43WQSR",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261212MNPC379H",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08547"
-        },
-        {
           "nama": "RFL 12GD",
           "qty": 1,
           "no_pesanan": "261212NM0WG917",
@@ -91,54 +31,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU KABAR"
-        },
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "261212MNUQQYH5",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "ET MF JZ 520",
-          "qty": 1,
-          "no_pesanan": "261212NW5Q9F6U",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "RTW 100L 3CH",
-          "qty": 1,
-          "no_pesanan": "261212NWH8BDTT",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        },
-        {
-          "nama": "RTW 120L 5",
-          "qty": 1,
-          "no_pesanan": "261212P6VF87NX",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
         }
       ]
     },
@@ -160,61 +52,8 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 14/12/2026",
-      "items": [
-        {
-          "nama": "D8SM",
-          "qty": 1,
-          "no_pesanan": "587746529095812887",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "SJ 854B",
-          "qty": 1,
-          "no_pesanan": "587797386342205069",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09065"
-        },
-        {
-          "nama": "AGATE 300",
-          "qty": 1,
-          "no_pesanan": "587799423051924981",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": ""
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 14/12/2026",
       "items": [
-        {
-          "nama": "RFL 12SSGCE",
-          "qty": 1,
-          "no_pesanan": "261212NVBPS2YJ",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
         {
           "nama": "WK 180 (4pcs) & SJ 280",
           "qty": 1,
@@ -228,58 +67,10 @@
           "no_do": "DO-202612/08347"
         },
         {
-          "nama": "BH15C",
-          "qty": 1,
-          "no_pesanan": "261213Q07S6QXQ",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
           "nama": "CF 160",
           "qty": 1,
           "no_pesanan": "261213QP1FKK1U",
           "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "D8SM",
-          "qty": 1,
-          "no_pesanan": "261212PE266352",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "CH 125M",
-          "qty": 1,
-          "no_pesanan": "261213SG6V6W8D",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "B 20HJ",
-          "qty": 1,
-          "no_pesanan": "261214SJ0V1BG2",
-          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
