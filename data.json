@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU KABAR"
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -87,7 +87,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -103,7 +104,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/09661"
         },
         {
           "nama": "CF 110",
@@ -114,7 +116,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         },
         {
           "nama": "C32",
@@ -125,7 +128,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/09753"
         },
         {
           "nama": "300ES B12",
@@ -136,7 +140,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/09753"
         }
       ]
     },
@@ -152,7 +157,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/09600"
         }
       ]
     }
