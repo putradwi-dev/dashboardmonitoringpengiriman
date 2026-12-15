@@ -146,14 +146,13 @@
         {
           "nama": "RQ25B",
           "qty": 1,
-          "no_pesanan": "261214U955JMY5",
+          "no_pesanan": "2612150K97RVH1",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu supir getra"
+          "potong_stok": false
         }
       ]
     },
