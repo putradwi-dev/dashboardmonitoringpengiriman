@@ -76,7 +76,7 @@
       ]
     },
     {
-      "grup": "SHOPE MT 16/12/2026",
+      "grup": "SHOPE MT 15/12/2026",
       "items": [
         {
           "nama": "K222 HITAM",
@@ -93,6 +93,22 @@
           "nama": "CF 110",
           "qty": 1,
           "no_pesanan": "261215W253BV8M",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE TANGSEL 15/12/2026",
+      "items": [
+        {
+          "nama": "C50",
+          "qty": 1,
+          "no_pesanan": "26121502UWC781",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
