@@ -99,6 +99,22 @@
       ]
     },
     {
+      "grup": "SHOPE TANGSEL 16/12/2026",
+      "items": [
+        {
+          "nama": "300ES B12",
+          "qty": 1,
+          "no_pesanan": "26121628KFJUUV",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "OFFLINE 16/12/2026",
       "items": [
         {
