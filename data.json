@@ -101,6 +101,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO"
+        },
+        {
+          "nama": "SR 120",
+          "qty": 1,
+          "no_pesanan": "26121634SAPE4Q",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
