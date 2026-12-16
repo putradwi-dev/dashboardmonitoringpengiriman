@@ -1,81 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 12/12/2026",
-      "items": [
-        {
-          "nama": "CF 210",
-          "qty": 1,
-          "no_pesanan": "587744434643633929",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08342"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 12/12/2026",
-      "items": [
-        {
-          "nama": "RFL 12SSGCE",
-          "qty": 1,
-          "no_pesanan": "261212NM0WG917",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU KABAR"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 14/12/2026",
-      "items": [
-        {
-          "nama": "WK 180 (4pcs) & SJ 280",
-          "qty": 1,
-          "no_pesanan": "261212PVQME9H7",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "CF 160",
-          "qty": 1,
-          "no_pesanan": "261213QP1FKK1U",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/08347"
-        },
-        {
-          "nama": "MB80RB",
-          "qty": 7,
-          "no_pesanan": "261213RN6U8HK9",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 15/12/2026",
       "items": [
         {
@@ -96,54 +21,6 @@
       "grup": "SHOPE MT 15/12/2026",
       "items": [
         {
-          "nama": "K222 HITAM",
-          "qty": 1,
-          "no_pesanan": "261214UKA1M26E",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09661"
-        },
-        {
-          "nama": "CF 110",
-          "qty": 1,
-          "no_pesanan": "261215W253BV8M",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
-          "nama": "C32",
-          "qty": 1,
-          "no_pesanan": "26121507PWEY8D",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09753"
-        },
-        {
-          "nama": "300ES B12",
-          "qty": 1,
-          "no_pesanan": "261212PUPJTUAE",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09753"
-        },
-        {
           "nama": "RQ25B",
           "qty": 1,
           "no_pesanan": "2612150K97RVH1",
@@ -153,23 +30,6 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE TANGSEL 15/12/2026",
-      "items": [
-        {
-          "nama": "C50",
-          "qty": 1,
-          "no_pesanan": "26121502UWC781",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09600"
         }
       ]
     }
