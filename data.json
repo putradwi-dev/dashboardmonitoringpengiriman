@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu supir MBG"
+          "no_do": "tunggu supir GETRA"
         }
       ]
     },
@@ -47,7 +47,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu DO"
+          "no_do": "DO-202612/10624"
         }
       ]
     },
@@ -116,7 +116,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -132,7 +133,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "PO KE MBG"
         }
       ]
     }
