@@ -13,7 +13,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/10789"
+          "no_do": "DO-202612/10789",
+          "sudah_packing": false,
+          "sudah_kirim": false
         },
         {
           "nama": "300ES B12",
@@ -25,7 +27,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/10813"
+          "no_do": "DO-202612/10813",
+          "sudah_packing": false,
+          "sudah_kirim": false
         },
         {
           "nama": "SR 120",
@@ -37,7 +41,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/11286"
+          "no_do": "DO-202612/11286",
+          "sudah_packing": false,
+          "sudah_kirim": false
         }
       ]
     },
@@ -54,7 +60,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/11266"
+          "no_do": "DO-202612/11266",
+          "sudah_packing": false,
+          "sudah_kirim": false
         }
       ]
     },
@@ -71,7 +79,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "PO KE MBG"
+          "no_do": "PO KE MBG",
+          "sudah_packing": false,
+          "sudah_kirim": false
         }
       ]
     },
@@ -87,7 +97,9 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "sudah_packing": false,
+          "sudah_kirim": false
         }
       ]
     },
@@ -104,7 +116,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "STOK MBP"
+          "no_do": "STOK MBP",
+          "sudah_packing": false,
+          "sudah_kirim": false
         },
         {
           "nama": "EXPO 770 WHITE",
@@ -116,7 +130,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/11286"
+          "no_do": "DO-202612/11286",
+          "sudah_packing": true,
+          "sudah_kirim": false
         },
         {
           "nama": "ET 118",
@@ -128,7 +144,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/11284"
+          "no_do": "DO-202612/11284",
+          "sudah_packing": true,
+          "sudah_kirim": false
         },
         {
           "nama": "CF 750",
@@ -140,7 +158,9 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu DO"
+          "no_do": "tunggu DO",
+          "sudah_packing": false,
+          "sudah_kirim": false
         },
         {
           "nama": "ICE 120SC",
@@ -151,7 +171,9 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "sudah_packing": false,
+          "sudah_kirim": false
         },
         {
           "nama": "DH 10",
@@ -162,7 +184,9 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "sudah_packing": false,
+          "sudah_kirim": false
         }
       ]
     }
