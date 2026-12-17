@@ -37,7 +37,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu do  besok"
+          "no_do": "DO-202612/11286"
         }
       ]
     },
@@ -54,7 +54,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202612/11266"
         }
       ]
     },
@@ -87,7 +87,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "STOK MBP"
         },
         {
           "nama": "EXPO 770 WHITE",
@@ -98,7 +99,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/11286"
         },
         {
           "nama": "ET 118",
@@ -109,7 +111,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/11284"
         },
         {
           "nama": "CF 750",
@@ -120,7 +123,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "tunggu DO"
         }
       ]
     }
