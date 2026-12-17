@@ -1,83 +1,8 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 15/12/2026",
-      "items": [
-        {
-          "nama": "EF 81",
-          "qty": 1,
-          "no_pesanan": "587815962692977907",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/09911"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 15/12/2026",
-      "items": [
-        {
-          "nama": "RQ25B",
-          "qty": 1,
-          "no_pesanan": "2612150K97RVH1",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu supir GETRA"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA MT 16/12/2026",
-      "items": [
-        {
-          "nama": "SJ 8503",
-          "qty": 1,
-          "no_pesanan": "587834629575050919",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/10624"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 16/12/2026",
       "items": [
-        {
-          "nama": "ET A9",
-          "qty": 1,
-          "no_pesanan": "2612162HVHQTVU",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU KABAR"
-        },
-        {
-          "nama": "GM WM 200G",
-          "qty": 2,
-          "no_pesanan": "2612162WMFENGS",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        },
         {
           "nama": "AB 208",
           "qty": 1,
@@ -147,6 +72,33 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 17/12/2026",
+      "items": [
+        {
+          "nama": "BD 202L",
+          "qty": 1,
+          "no_pesanan": "2612162Q1GC8HJ",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "EXPO 770 WHITE",
+          "qty": 1,
+          "no_pesanan": "26121638MSSH7F",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
