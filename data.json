@@ -79,9 +79,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "PO KE MBG",
-          "sudah_packing": false,
-          "sudah_kirim": false
+          "no_do": "PO KE MBG"
         }
       ]
     },
