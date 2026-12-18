@@ -29,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "PO KE MBG"
         }
       ]
     },
@@ -45,7 +46,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Do-202612/12076"
         },
         {
           "nama": "CF 1200",
@@ -56,7 +58,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Do-202612/12076"
         },
         {
           "nama": "CF 460",
@@ -67,7 +70,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Do-202612/12629"
         }
       ]
     },
@@ -83,7 +87,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU MBG Ketangerang"
         }
       ]
     }
