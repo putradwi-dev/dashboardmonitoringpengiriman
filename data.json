@@ -31,6 +31,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
+        },
+        {
+          "nama": "BD 202",
+          "qty": 1,
+          "no_pesanan": "12/19/2026",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
