@@ -1,53 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "SHOPE MT 16/12/2026",
-      "items": [
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261216201TX6A0",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/10789",
-          "sudah_packing": false,
-          "sudah_kirim": false
-        },
-        {
-          "nama": "300ES B12",
-          "qty": 1,
-          "no_pesanan": "26121629R0PW3R",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/10813",
-          "sudah_packing": false,
-          "sudah_kirim": false
-        },
-        {
-          "nama": "SR 120",
-          "qty": 1,
-          "no_pesanan": "26121634SAPE4Q",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/11286",
-          "sudah_packing": false,
-          "sudah_kirim": false
-        }
-      ]
-    },
-    {
       "grup": "SHOPE TANGSEL 16/12/2026",
       "items": [
         {
@@ -84,110 +37,29 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 17/12/2026",
+      "grup": "SHOPE MT 18/12/2026",
       "items": [
         {
-          "nama": "GM MF 01",
+          "nama": "OPAL",
           "qty": 1,
-          "no_pesanan": "587857220604888990",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "sudah_packing": false,
-          "sudah_kirim": false,
-          "no_do": "PO KE MBG"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 17/12/2026",
-      "items": [
-        {
-          "nama": "BD 202L",
-          "qty": 1,
-          "no_pesanan": "2612162Q1GC8HJ",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP",
-          "sudah_packing": false,
-          "sudah_kirim": false
-        },
-        {
-          "nama": "EXPO 770 WHITE",
-          "qty": 1,
-          "no_pesanan": "26121638MSSH7F",
+          "no_pesanan": "2612175YE2PE9C",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/11286",
-          "sudah_packing": true,
-          "sudah_kirim": false
+          "potong_stok": false
         },
         {
-          "nama": "ET 118",
+          "nama": "CF 1200",
           "qty": 1,
-          "no_pesanan": "261215V7FST7P8",
+          "no_pesanan": "2612175YGFVDTX",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/11284",
-          "sudah_packing": true,
-          "sudah_kirim": false
-        },
-        {
-          "nama": "CF 750",
-          "qty": 1,
-          "no_pesanan": "26121751FS7UAK",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/11336",
-          "sudah_packing": false,
-          "sudah_kirim": false
-        },
-        {
-          "nama": "ICE 120SC",
-          "qty": 1,
-          "no_pesanan": "26121757FSREB1",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "sudah_packing": false,
-          "sudah_kirim": false,
-          "no_do": "DO-202612/11447"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "2612175DC16JNF",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "sudah_packing": false,
-          "sudah_kirim": false,
-          "no_do": "DO-202612/11762"
+          "potong_stok": false
         }
       ]
     }
