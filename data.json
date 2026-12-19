@@ -70,6 +70,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "TOKOPEDIA MT 21/12/2026",
+      "items": [
+        {
+          "nama": "BD 202",
+          "qty": 1,
+          "no_pesanan": "587904209518232676",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
