@@ -23,18 +23,6 @@
         {
           "nama": "BD 202",
           "qty": 1,
-          "no_pesanan": "587874007867754278",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        },
-        {
-          "nama": "BD 202",
-          "qty": 1,
           "no_pesanan": "587879133617685668",
           "ekspedisi": "J&T",
           "kayu": false,
@@ -48,30 +36,6 @@
     {
       "grup": "SHOPE MT 18/12/2026",
       "items": [
-        {
-          "nama": "OPAL",
-          "qty": 1,
-          "no_pesanan": "2612175YE2PE9C",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Do-202612/12076"
-        },
-        {
-          "nama": "CF 1200",
-          "qty": 1,
-          "no_pesanan": "2612175YGFVDTX",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Do-202612/12076"
-        },
         {
           "nama": "CF 460",
           "qty": 1,
@@ -100,6 +64,22 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU MBG Ketangerang"
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 19/12/2026",
+      "items": [
+        {
+          "nama": "BD 300",
+          "qty": 1,
+          "no_pesanan": "261219916RAEBC",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
