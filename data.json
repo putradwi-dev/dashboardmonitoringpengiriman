@@ -34,23 +34,6 @@
       ]
     },
     {
-      "grup": "SHOPE MT 18/12/2026",
-      "items": [
-        {
-          "nama": "CF 460",
-          "qty": 1,
-          "no_pesanan": "2612188473ASH5",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "Do-202612/12629"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 19/12/2026",
       "items": [
         {
