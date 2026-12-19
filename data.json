@@ -68,6 +68,22 @@
       ]
     },
     {
+      "grup": "TOKOPEDIA MT 19/12/2026",
+      "items": [
+        {
+          "nama": "BD 202",
+          "qty": 1,
+          "no_pesanan": "587893700325967364",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE MT 19/12/2026",
       "items": [
         {
