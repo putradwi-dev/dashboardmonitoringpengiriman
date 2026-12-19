@@ -86,6 +86,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 21/12/2026",
+      "items": [
+        {
+          "nama": "BD 300",
+          "qty": 1,
+          "no_pesanan": "261219AYY2HE9G",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
