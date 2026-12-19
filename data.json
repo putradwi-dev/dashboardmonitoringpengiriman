@@ -18,22 +18,6 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 18/12/2026",
-      "items": [
-        {
-          "nama": "BD 202",
-          "qty": 1,
-          "no_pesanan": "587879133617685668",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 19/12/2026",
       "items": [
         {
@@ -59,17 +43,6 @@
           "potong_stok": false
         },
         {
-          "nama": "BD 300",
-          "qty": 1,
-          "no_pesanan": "587900412456240593",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        },
-        {
           "nama": "SJ 8502",
           "qty": 1,
           "no_pesanan": "587900757904033134",
@@ -85,17 +58,6 @@
     {
       "grup": "SHOPE MT 19/12/2026",
       "items": [
-        {
-          "nama": "BD 300",
-          "qty": 1,
-          "no_pesanan": "261219916RAEBC",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        },
         {
           "nama": "B 20HJ",
           "qty": 3,
