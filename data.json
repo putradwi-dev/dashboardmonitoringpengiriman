@@ -102,6 +102,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE TANGSEL 21/12/2026",
+      "items": [
+        {
+          "nama": "KS 100E",
+          "qty": 1,
+          "no_pesanan": "261220BS0JPCKQ",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
