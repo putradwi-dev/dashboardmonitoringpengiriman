@@ -144,6 +144,28 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
+        },
+        {
+          "nama": "URFC 1200 & GF 75",
+          "qty": 1,
+          "no_pesanan": "261220CWFDWPM2",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "GC 388",
+          "qty": 1,
+          "no_pesanan": "261220CWFDWPM3",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
