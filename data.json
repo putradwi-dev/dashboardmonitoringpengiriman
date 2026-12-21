@@ -117,6 +117,17 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
+        },
+        {
+          "nama": "AGATE 300",
+          "qty": 1,
+          "no_pesanan": "587939187287623247",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
@@ -271,6 +282,17 @@
           "qty": 1,
           "no_pesanan": "261221EHCX6VMK",
           "ekspedisi": "JNE",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "EXPO 490PH",
+          "qty": 1,
+          "no_pesanan": "12/21/2026",
+          "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
