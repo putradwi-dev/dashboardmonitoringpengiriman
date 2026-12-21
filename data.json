@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "OFFLINE 16/12/2026",
-      "items": [
-        {
-          "nama": "MEJA CUSTOM",
-          "qty": 2,
-          "no_pesanan": "",
-          "ekspedisi": "KURIR TOKO",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA MT 19/12/2026",
       "items": [
         {
