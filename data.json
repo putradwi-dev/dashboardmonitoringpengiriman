@@ -299,6 +299,33 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 22/12/2026",
+      "items": [
+        {
+          "nama": "JL 30SC",
+          "qty": 1,
+          "no_pesanan": "261221FTYJRR71",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "XCC 120",
+          "qty": 1,
+          "no_pesanan": "261221FU9Q106N",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
