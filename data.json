@@ -188,6 +188,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "OFFLINE 22/12/2026",
+      "items": [
+        {
+          "nama": "EXPO 1200 IC",
+          "qty": 1,
+          "no_pesanan": "PT. KOPI KINA INDONESIA",
+          "ekspedisi": "KURIR TOKO",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "KIRIM 23/12/2026",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
