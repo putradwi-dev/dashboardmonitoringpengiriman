@@ -125,6 +125,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
+        },
+        {
+          "nama": "RUBY 280",
+          "qty": 1,
+          "no_pesanan": "587962302737188854",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
