@@ -183,6 +183,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE TANGSEL 22/12/2026",
+      "items": [
+        {
+          "nama": "C70",
+          "qty": 1,
+          "no_pesanan": "261221G6U5QADF",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
