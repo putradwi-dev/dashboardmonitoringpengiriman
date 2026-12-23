@@ -18,101 +18,19 @@
       ]
     },
     {
-      "grup": "SHOPE MT 19/12/2026",
-      "items": [
-        {
-          "nama": "B 20HJ",
-          "qty": 3,
-          "no_pesanan": "261219AN7NACNV",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/13080"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 21/12/2026",
-      "items": [
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261220DAVX846M",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu info"
-        },
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261220DX0DQ4W0",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu info"
-        },
-        {
-          "nama": "AB 208",
-          "qty": 1,
-          "no_pesanan": "261221EF37PFG7",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu info"
-        },
-        {
-          "nama": "EXPO 490PH",
-          "qty": 1,
-          "no_pesanan": "261221FJACMM99",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG SURABAYA"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 22/12/2026",
       "items": [
         {
-          "nama": "JL 30SC",
+          "nama": "RTR 130L 1CH",
           "qty": 1,
-          "no_pesanan": "261221FTYJRR71",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14726"
-        },
-        {
-          "nama": "XCC 120",
-          "qty": 1,
-          "no_pesanan": "261221FU9Q106N",
+          "no_pesanan": "261222J0N9TBPS",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/14726"
+          "no_do": "DO-202612/14661"
         },
         {
           "nama": "GM RFL 12C",
@@ -125,35 +43,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "STOK DI MBG"
-        },
-        {
-          "nama": "RTR 130L 1CH",
-          "qty": 1,
-          "no_pesanan": "261222J0N9TBPS",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14661"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE TANGSEL 22/12/2026",
-      "items": [
-        {
-          "nama": "C70",
-          "qty": 1,
-          "no_pesanan": "261221G6U5QADF",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14726"
         }
       ]
     },
@@ -168,7 +57,7 @@
           "kayu": false,
           "terlambat": false,
           "batal": false,
-          "catatan_manual": "KIRIM 23/12/2026",
+          "catatan_manual": "KIRIM HARI INI",
           "potong_stok": false,
           "no_do": "STOK DI MBG"
         }
