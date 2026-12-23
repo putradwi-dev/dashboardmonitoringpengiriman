@@ -9,8 +9,8 @@
           "no_pesanan": "587893700325967364",
           "ekspedisi": "J&T",
           "kayu": false,
-          "terlambat": true,
-          "batal": false,
+          "terlambat": false,
+          "batal": true,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
