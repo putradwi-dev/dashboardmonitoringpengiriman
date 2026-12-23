@@ -21,18 +21,6 @@
       "grup": "SHOPE MT 22/12/2026",
       "items": [
         {
-          "nama": "RTR 130L 1CH",
-          "qty": 1,
-          "no_pesanan": "261222J0N9TBPS",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14661"
-        },
-        {
           "nama": "GM RFL 12C",
           "qty": 1,
           "no_pesanan": "261222HX02BQDJ",
@@ -66,17 +54,6 @@
     {
       "grup": "SHOPE MT 23/12/2026",
       "items": [
-        {
-          "nama": "WB 20SC",
-          "qty": 1,
-          "no_pesanan": "261222JD575FYM",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        },
         {
           "nama": "SY 2200",
           "qty": 1,
