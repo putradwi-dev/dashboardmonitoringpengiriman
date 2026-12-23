@@ -14,30 +14,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
-        },
-        {
-          "nama": "1520PT",
-          "qty": 12,
-          "no_pesanan": "587896350487053425",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/13080"
-        },
-        {
-          "nama": "SJ 8502",
-          "qty": 1,
-          "no_pesanan": "587900757904033134",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/13080"
         }
       ]
     },
@@ -112,64 +88,6 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 22/12/2026",
-      "items": [
-        {
-          "nama": "BD 202",
-          "qty": 1,
-          "no_pesanan": "587944241245619462",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        },
-        {
-          "nama": "RUBY 280",
-          "qty": 1,
-          "no_pesanan": "587962302737188854",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14835"
-        }
-      ]
-    },
-    {
-      "grup": "TOKOPEDIA ADT 22/12/2026",
-      "items": [
-        {
-          "nama": "GSC 15",
-          "qty": 2,
-          "no_pesanan": "587943674185876897",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14726"
-        },
-        {
-          "nama": "GSC 15",
-          "qty": 1,
-          "no_pesanan": "587953334887089641",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14726"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 22/12/2026",
       "items": [
         {
@@ -219,23 +137,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/14661"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE ADT 22/12/2026",
-      "items": [
-        {
-          "nama": "PLANCA",
-          "qty": 1,
-          "no_pesanan": "261222HSJ21Y0V",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/14560"
         }
       ]
     },
