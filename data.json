@@ -66,6 +66,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 24/12/2026",
+      "items": [
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261223MV89RWH5",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
