@@ -62,6 +62,22 @@
           "no_do": "STOK DI MBG"
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 23/12/2026",
+      "items": [
+        {
+          "nama": "WB 20SC",
+          "qty": 1,
+          "no_pesanan": "261222JD575FYM",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
