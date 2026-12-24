@@ -109,6 +109,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE MT 26/12/2026",
+      "items": [
+        {
+          "nama": "300ES B12",
+          "qty": 1,
+          "no_pesanan": "261224QCUV12GV",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
