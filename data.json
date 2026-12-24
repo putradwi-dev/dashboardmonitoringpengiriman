@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "SHOPE MT 22/12/2026",
-      "items": [
-        {
-          "nama": "GM RFL 12C",
-          "qty": 1,
-          "no_pesanan": "261222HX02BQDJ",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": true,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK DI MBG"
-        }
-      ]
-    },
-    {
       "grup": "TOKOPEDIA ADT 24/12/2026",
       "items": [
         {
@@ -38,54 +21,6 @@
       "grup": "SHOPE MT 24/12/2026",
       "items": [
         {
-          "nama": "CF 210",
-          "qty": 1,
-          "no_pesanan": "261223KYJ6UPB1",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "supir MBG"
-        },
-        {
-          "nama": "GM HS20",
-          "qty": 1,
-          "no_pesanan": "261223NBB38Y9Q",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        },
-        {
-          "nama": "BG 05",
-          "qty": 1,
-          "no_pesanan": "261224PQDA75UU",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO"
-        },
-        {
-          "nama": "GMB 50 BLACK INOX",
-          "qty": 1,
-          "no_pesanan": "261224Q9J87TU1",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
           "nama": "GM DZM 160",
           "qty": 1,
           "no_pesanan": "261224Q9AWMVM1",
@@ -96,17 +31,6 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
-        },
-        {
-          "nama": "EF 81",
-          "qty": 1,
-          "no_pesanan": "261224QBSAQPQY",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
         }
       ]
     },
