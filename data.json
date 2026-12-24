@@ -30,7 +30,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "tunggu NO DO"
+          "no_do": "DO-202612/16055"
         }
       ]
     },
@@ -47,7 +47,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "supir MBG"
+          "no_do": "TUNGGU supir MBG"
         },
         {
           "nama": "GM HS20",
@@ -71,7 +71,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "DO-202612/16262"
         }
       ]
     }
