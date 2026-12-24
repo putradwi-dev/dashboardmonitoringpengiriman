@@ -96,6 +96,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE MBG"
+        },
+        {
+          "nama": "EF 81",
+          "qty": 1,
+          "no_pesanan": "261224QBSAQPQY",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
