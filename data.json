@@ -1,23 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 19/12/2026",
-      "items": [
-        {
-          "nama": "BD 202",
-          "qty": 1,
-          "no_pesanan": "587893700325967364",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": true,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 22/12/2026",
       "items": [
         {
@@ -26,7 +9,7 @@
           "no_pesanan": "261222HX02BQDJ",
           "ekspedisi": "J&T",
           "kayu": true,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -52,12 +35,12 @@
       ]
     },
     {
-      "grup": "SHOPE MT 23/12/2026",
+      "grup": "TOKOPEDIA ADT 24/12/2026",
       "items": [
         {
-          "nama": "SY 2200",
-          "qty": 1,
-          "no_pesanan": "261223MPU5VCV6",
+          "nama": "H0011-1",
+          "qty": 6,
+          "no_pesanan": "587980407752198003",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
@@ -71,9 +54,31 @@
       "grup": "SHOPE MT 24/12/2026",
       "items": [
         {
-          "nama": "DH 10",
+          "nama": "XS 110 & CF 1200",
           "qty": 1,
-          "no_pesanan": "261223MV89RWH5",
+          "no_pesanan": "261223MYPQ6DNR",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "CF 210",
+          "qty": 1,
+          "no_pesanan": "261223KYJ6UPB1",
+          "ekspedisi": "JNE",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "GM HS20",
+          "qty": 1,
+          "no_pesanan": "261223NBB38Y9Q",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
