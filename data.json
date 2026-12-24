@@ -29,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "tunggu NO DO"
         }
       ]
     },
@@ -45,7 +46,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "Pinjam"
         },
         {
           "nama": "GM HS20",
@@ -56,7 +58,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "PO KE MBG"
         },
         {
           "nama": "BG 05",
@@ -67,7 +70,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     }
