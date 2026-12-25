@@ -48,17 +48,6 @@
           "potong_stok": false
         },
         {
-          "nama": "XS 200",
-          "qty": 1,
-          "no_pesanan": "261225SC5YKBKD",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false
-        },
-        {
           "nama": "KS 10000",
           "qty": 1,
           "no_pesanan": "261225T200FUFV",
