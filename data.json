@@ -26,6 +26,22 @@
           "potong_stok": false
         }
       ]
+    },
+    {
+      "grup": "SHOPE ADT 26/12/2026",
+      "items": [
+        {
+          "nama": "ORION WOOD",
+          "qty": 1,
+          "no_pesanan": "261225S6BP688T",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
     }
   ],
   "stok_tangerang": [
