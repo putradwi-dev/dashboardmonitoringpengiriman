@@ -1,40 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA ADT 24/12/2026",
-      "items": [
-        {
-          "nama": "H0011-1",
-          "qty": 6,
-          "no_pesanan": "587980407752198003",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "tunggu NO DO"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 24/12/2026",
-      "items": [
-        {
-          "nama": "GM DZM 160",
-          "qty": 1,
-          "no_pesanan": "261224Q9AWMVM1",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 26/12/2026",
       "items": [
         {
