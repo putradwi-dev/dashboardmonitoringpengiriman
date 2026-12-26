@@ -16,18 +16,6 @@
           "no_do": "TUNGGU DO BESOK"
         },
         {
-          "nama": "BD 202",
-          "qty": 1,
-          "no_pesanan": "261225R8D0ATG3",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "STOK MBP"
-        },
-        {
           "nama": "LB 20",
           "qty": 1,
           "no_pesanan": "261225S8XYMXYJ",
@@ -91,6 +79,22 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO BESOK"
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 28/12/2026",
+      "items": [
+        {
+          "nama": "DH 10",
+          "qty": 1,
+          "no_pesanan": "261225T20Y1515",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
