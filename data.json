@@ -52,18 +52,6 @@
           "no_do": "TUNGGU DO BESOK"
         },
         {
-          "nama": "KS 10000",
-          "qty": 1,
-          "no_pesanan": "261225T200FUFV",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "TUNGGU DO BESOK"
-        },
-        {
           "nama": "DH 10",
           "qty": 1,
           "no_pesanan": "261225TEXH7B4D",
