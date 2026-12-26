@@ -61,8 +61,19 @@
         {
           "nama": "DH 10",
           "qty": 1,
-          "no_pesanan": "12/26/2026",
+          "no_pesanan": "261225TEXH7B4D",
           "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "D8SM",
+          "qty": 1,
+          "no_pesanan": "261225SJUJKETV",
+          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
