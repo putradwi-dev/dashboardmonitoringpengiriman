@@ -83,6 +83,33 @@
       ]
     },
     {
+      "grup": "TOKOPEDIA MT 28/12/2026",
+      "items": [
+        {
+          "nama": "BPT 15",
+          "qty": 1,
+          "no_pesanan": "588052366317028440",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "SC D8H",
+          "qty": 1,
+          "no_pesanan": "588053471365858330",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE MT 28/12/2026",
       "items": [
         {
