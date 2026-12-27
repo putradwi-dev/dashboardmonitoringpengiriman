@@ -139,7 +139,7 @@
           "qty": 1,
           "no_pesanan": "26122722Y5S5CJ",
           "ekspedisi": "J&T",
-          "kayu": false,
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
