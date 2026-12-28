@@ -13,7 +13,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "LB 20",
@@ -25,7 +25,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "DH 10",
@@ -37,7 +37,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "DH 10",
@@ -49,7 +49,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "D8SM",
@@ -61,7 +61,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         }
       ]
     },
@@ -78,7 +78,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "TUNGGU DO"
+          "no_do": "TUNGGU DO BESOK"
         }
       ]
     },
@@ -185,6 +185,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PINJAM DULU jika ada"
+        },
+        {
+          "nama": "RTW 160L 5",
+          "qty": 1,
+          "no_pesanan": "2612283EBY2E8K",
+          "ekspedisi": "JNE",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
