@@ -13,7 +13,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/16906"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "LB 20",
@@ -25,7 +25,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "DH 10",
@@ -37,7 +37,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "DH 10",
@@ -49,7 +49,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO BESOK"
         },
         {
           "nama": "D8SM",
@@ -61,7 +61,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO BESOK"
         }
       ]
     },
@@ -78,7 +78,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO BESOK"
         }
       ]
     },
@@ -95,7 +95,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "SC D8H",
@@ -107,7 +107,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         }
       ]
     },
@@ -124,7 +124,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "SC D8H",
@@ -136,7 +136,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "TF 500SN",
@@ -148,7 +148,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "HR 85E",
@@ -160,7 +160,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "DO-202612/17017"
+          "no_do": "TUNGGU DO"
         },
         {
           "nama": "AB 208",
@@ -197,6 +197,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU DO"
+        },
+        {
+          "nama": "F0021",
+          "qty": 1,
+          "no_pesanan": "2612283SNVGAKH",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
