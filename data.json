@@ -172,7 +172,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "PINJAM DULU jika ada"
+          "no_do": "TUNGGU SUPIR MBG"
         },
         {
           "nama": "CF 310",
@@ -184,7 +184,7 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
-          "no_do": "PINJAM DULU jika ada"
+          "no_do": "TUNGGU SUPIR MBG"
         },
         {
           "nama": "RTW 160L 5",
@@ -195,7 +195,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "TUNGGU DO"
         }
       ]
     }
