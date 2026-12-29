@@ -1,71 +1,6 @@
 {
   "belum_kirim": [
     {
-      "grup": "SHOPE MT 26/12/2026",
-      "items": [
-        {
-          "nama": "300ES B12",
-          "qty": 1,
-          "no_pesanan": "261224QCUV12GV",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/16906"
-        },
-        {
-          "nama": "LB 20",
-          "qty": 1,
-          "no_pesanan": "261225S8XYMXYJ",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261225SFGSJ7B2",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261225TEXH7B4D",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "D8SM",
-          "qty": 1,
-          "no_pesanan": "261225SJUJKETV",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "pakai stok MBP"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE ADT 26/12/2026",
       "items": [
         {
@@ -83,92 +18,15 @@
       ]
     },
     {
-      "grup": "TOKOPEDIA MT 28/12/2026",
-      "items": [
-        {
-          "nama": "BPT 15",
-          "qty": 1,
-          "no_pesanan": "588052366317028440",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "SC D8H",
-          "qty": 1,
-          "no_pesanan": "588053471365858330",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        }
-      ]
-    },
-    {
       "grup": "SHOPE MT 28/12/2026",
       "items": [
-        {
-          "nama": "DH 10",
-          "qty": 1,
-          "no_pesanan": "261225T20Y1515",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "SC D8H",
-          "qty": 1,
-          "no_pesanan": "261227227KDJKB",
-          "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "TF 500SN",
-          "qty": 1,
-          "no_pesanan": "26122722Y5S5CJ",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
-        {
-          "nama": "HR 85E",
-          "qty": 2,
-          "no_pesanan": "2612272B8XN0U2",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17017"
-        },
         {
           "nama": "AB 208",
           "qty": 1,
           "no_pesanan": "2612271AN9WXV0",
           "ekspedisi": "J&T",
           "kayu": true,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
@@ -180,35 +38,27 @@
           "no_pesanan": "2612271VT62FDX",
           "ekspedisi": "J&T",
           "kayu": true,
-          "terlambat": false,
+          "terlambat": true,
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "TUNGGU SUPIR MBG"
-        },
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE MT 29/12/2026",
+      "items": [
         {
-          "nama": "RTW 160L 5",
+          "nama": "DHH 180C",
           "qty": 1,
-          "no_pesanan": "2612283EBY2E8K",
-          "ekspedisi": "JNE",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17175"
-        },
-        {
-          "nama": "F0021",
-          "qty": 1,
-          "no_pesanan": "2612283SNVGAKH",
+          "no_pesanan": "612284VBAUW3R",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/17259"
+          "potong_stok": false
         }
       ]
     }
