@@ -1,5 +1,22 @@
 {
-  "belum_kirim": [],
+  "belum_kirim": [
+    {
+      "grup": "SHOPE MT 30/12/2026",
+      "items": [
+        {
+          "nama": "SD 516B",
+          "qty": 1,
+          "no_pesanan": "2612308HRAVHJP",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    }
+  ],
   "stok_tangerang": [
     {
       "nama": "DH3P GOMESIN",
