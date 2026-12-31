@@ -14,6 +14,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "PO KE JAKSEL"
+        },
+        {
+          "nama": "BD 102",
+          "qty": 1,
+          "no_pesanan": "588136877412156638",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
