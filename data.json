@@ -43,6 +43,17 @@
           "catatan_manual": "",
           "potong_stok": false,
           "no_do": "DO-202612/19437"
+        },
+        {
+          "nama": "GF 75",
+          "qty": 1,
+          "no_pesanan": "261231BQ1XYU4S",
+          "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     }
