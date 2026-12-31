@@ -12,7 +12,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "PO KE JAKSEL"
         }
       ]
     },
@@ -28,7 +29,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/19418"
         },
         {
           "nama": "XCC 120",
@@ -39,7 +41,8 @@
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false
+          "potong_stok": false,
+          "no_do": "DO-202612/19437"
         }
       ]
     }
