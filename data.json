@@ -1,25 +1,13 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 31/12/2026",
+      "grup": "SHOPE MT 31/12/2026",
       "items": [
         {
-          "nama": "BD 202",
+          "nama": "GF 75",
           "qty": 1,
-          "no_pesanan": "588132785710793747",
+          "no_pesanan": "261231BQ1XYU4S",
           "ekspedisi": "J&T",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE JAKSEL"
-        },
-        {
-          "nama": "BD 102",
-          "qty": 1,
-          "no_pesanan": "588136877412156638",
-          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
@@ -29,36 +17,28 @@
       ]
     },
     {
-      "grup": "SHOPE MT 31/12/2026",
+      "grup": "SHOPE MT 2/1/2027",
       "items": [
         {
-          "nama": "RUBY 280",
+          "nama": "CF 1200",
           "qty": 1,
-          "no_pesanan": "2612309RPDVKY4",
+          "no_pesanan": "270101CTCEQ1V6",
           "ekspedisi": "J&T",
           "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/19418"
-        },
+          "potong_stok": false
+        }
+      ]
+    },
+    {
+      "grup": "SHOPE ADT 2/1/2027",
+      "items": [
         {
-          "nama": "XCC 120",
+          "nama": "KS 10000",
           "qty": 1,
-          "no_pesanan": "2612309T5A2F04",
-          "ekspedisi": "JNE",
-          "kayu": false,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/19437"
-        },
-        {
-          "nama": "GF 75",
-          "qty": 1,
-          "no_pesanan": "261231BQ1XYU4S",
+          "no_pesanan": "270101CQB143SG",
           "ekspedisi": "J&T",
           "kayu": false,
           "terlambat": false,
