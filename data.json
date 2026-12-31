@@ -1,48 +1,29 @@
 {
   "belum_kirim": [
     {
-      "grup": "TOKOPEDIA MT 30/12/2026",
+      "grup": "SHOPE MT 31/12/2026",
       "items": [
         {
-          "nama": "EF 81",
-          "qty": 3,
-          "no_pesanan": "588117976596449275",
+          "nama": "RUBY 280",
+          "qty": 1,
+          "no_pesanan": "2612309RPDVKY4",
           "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "XCC 120",
+          "qty": 1,
+          "no_pesanan": "2612309T5A2F04",
+          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/19148"
-        }
-      ]
-    },
-    {
-      "grup": "SHOPE MT 30/12/2026",
-      "items": [
-        {
-          "nama": "SD 516B",
-          "qty": 1,
-          "no_pesanan": "2612308HRAVHJP",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "DO-202612/18914"
-        },
-        {
-          "nama": "GM RFL 12D",
-          "qty": 1,
-          "no_pesanan": "2612308SD86UGH",
-          "ekspedisi": "J&T",
-          "kayu": true,
-          "terlambat": false,
-          "batal": false,
-          "catatan_manual": "",
-          "potong_stok": false,
-          "no_do": "PO KE MBG"
+          "potong_stok": false
         }
       ]
     }
