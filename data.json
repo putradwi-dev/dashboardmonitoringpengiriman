@@ -100,6 +100,17 @@
           "batal": false,
           "catatan_manual": "",
           "potong_stok": false
+        },
+        {
+          "nama": "LB 20",
+          "qty": 1,
+          "no_pesanan": "270101CSMC66UH",
+          "ekspedisi": "JNE",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
         }
       ]
     },
@@ -111,6 +122,17 @@
           "qty": 1,
           "no_pesanan": "270101CQB143SG",
           "ekspedisi": "J&T",
+          "kayu": false,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        },
+        {
+          "nama": "RFL 12GD",
+          "qty": 1,
+          "no_pesanan": "270101CP7K99C6",
+          "ekspedisi": "JNE",
           "kayu": false,
           "terlambat": false,
           "batal": false,
