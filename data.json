@@ -35,7 +35,7 @@
           "qty": 1,
           "no_pesanan": "270101DHJ2V0QU",
           "ekspedisi": "J&T",
-          "kayu": false,
+          "kayu": true,
           "terlambat": false,
           "batal": false,
           "catatan_manual": "",
