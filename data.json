@@ -17,6 +17,22 @@
       ]
     },
     {
+      "grup": "TOKOPEDIA MT 2/1/2027",
+      "items": [
+        {
+          "nama": "LOYANG 3CM & AP 6430",
+          "qty": 5,
+          "no_pesanan": "588154274747418126",
+          "ekspedisi": "J&T",
+          "kayu": true,
+          "terlambat": false,
+          "batal": false,
+          "catatan_manual": "",
+          "potong_stok": false
+        }
+      ]
+    },
+    {
       "grup": "SHOPE MT 2/1/2027",
       "items": [
         {
